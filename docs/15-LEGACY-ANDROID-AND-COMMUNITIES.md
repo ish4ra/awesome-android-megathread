@@ -68,9 +68,16 @@ Always verify breaking Play Integrity changes, device-specific ROM threads, and 
 | **r/Magisk** | Magisk, KernelSU, APatch, Zygisk, LSPosed, root hiding, and Play Integrity troubleshooting. | [reddit.com/r/Magisk](https://www.reddit.com/r/Magisk/) |
 | **r/LineageOS** | Official LineageOS releases, GApps/MicroG setup, and device support discussions. | [reddit.com/r/LineageOS](https://www.reddit.com/r/LineageOS/) |
 | **r/GrapheneOS** | Hardened Pixel security, Sandboxed Google Play, banking compatibility, and GrapheneOS updates. | [reddit.com/r/GrapheneOS](https://www.reddit.com/r/GrapheneOS/) |
-| **r/revancedapp** | Official ReVanced Manager patching guides, troubleshooting, and patch updates. | [reddit.com/r/revancedapp](https://www.reddit.com/r/revancedapp/) |
+| **r/MorpheApp** | Official **Morphe Manager & Morphe Patches** hub (2026 #1 APK patcher, MicroG-RE, migrated patches). | [reddit.com/r/MorpheApp](https://www.reddit.com/r/MorpheApp/) |
+| **r/revancedapp** | Legacy ReVanced Manager DIY patching help and patch discussions. | [reddit.com/r/revancedapp](https://www.reddit.com/r/revancedapp/) |
+| **r/Nuvio** | Official community for **Nuvio Mobile & Nuvio TV** streaming client plugins, optimization, and forks. | [reddit.com/r/Nuvio](https://www.reddit.com/r/Nuvio/) |
+| **r/StremioAddons** | Community add-on ecosystem, debrid integrations, and troubleshooting for Stremio & compatible clients. | [reddit.com/r/StremioAddons](https://www.reddit.com/r/StremioAddons/) |
+| **r/SpotiFLAC & r/musichoarder** | Lossless FLAC archiving, Soulseek/Seeker workflows, and post-Oct 2026 SpotiFLAC updates. | [r/SpotiFLAC](https://www.reddit.com/r/SpotiFLAC/) · [r/musichoarder](https://www.reddit.com/r/musichoarder/) |
+| **r/animeapp & r/mangapiracy** | Mihon, Komikku, Anikku, AnymeX, Shiru, LNReader, and open-source reader extension updates. | [r/animeapp](https://www.reddit.com/r/animeapp/) · [r/mangapiracy](https://www.reddit.com/r/mangapiracy/) |
+| **r/FREEMEDIAHECKYEAH & r/Piracy** | The internet's largest community-vetted free-media, mobile utility, and open-web megathread indexes. | [r/FREEMEDIAHECKYEAH](https://www.reddit.com/r/FREEMEDIAHECKYEAH/) · [r/Piracy](https://www.reddit.com/r/Piracy/) |
+| **r/browsers & r/PasswordManagers** | Deep live comparisons of Titanium, IronFox, Cromite, Waterfox, Proton Pass, Bitwarden, and 2FA apps. | [r/browsers](https://www.reddit.com/r/browsers/) · [r/PasswordManagers](https://www.reddit.com/r/PasswordManagers/) |
 | **r/EmulationOnAndroid** | Dolphin, Azahar, NetherSX2, ARMSX2, Switch emulators, RPCSX, Winlator, and Mesa Turnip driver benchmarks. | [reddit.com/r/EmulationOnAndroid](https://www.reddit.com/r/EmulationOnAndroid/) |
-| **r/AndroidTV** | Google TV / Android TV boxes, Projectivy Launcher, SmartTube, Kodi, Stremio, and ADB debloating. | [reddit.com/r/AndroidTV](https://www.reddit.com/r/AndroidTV/) |
+| **r/AndroidTV** | Google TV / Android TV boxes, Projectivy Launcher, SmartTube, Orvix, Nuvio TV, Kodi, Stremio, and ADB debloating. | [reddit.com/r/AndroidTV](https://www.reddit.com/r/AndroidTV/) |
 | **r/degoogle** | Practical DeGoogling, MicroG, Work Profile isolation, and privacy-respecting mobile setups. | [reddit.com/r/degoogle](https://www.reddit.com/r/degoogle/) |
 | **Keep Android Open** | Community coalition tracking Google's Android Developer Verification rollout and advocating for open sideloading. | [keepandroidopen.org](https://keepandroidopen.org/) |
 
@@ -82,6 +89,7 @@ Always verify breaking Play Integrity changes, device-specific ROM threads, and 
 
 | Repository | Focus | Official Link |
 |---|---|---|
+| <img src="../assets/icons/orvix.png" width="18" height="18" valign="middle" /> &nbsp;**Orvix** | Cross-platform Flutter cinematic media hub for Android, Android TV, Windows, macOS & iOS (multi-provider, cloud/debrid, Free P2P, `libmpv`, AI Sinhala subtitles). | [ish4ra/Orvix](https://github.com/ish4ra/Orvix) |
 | **EverythingApplePro** | Sister **A–Z iOS, iPadOS & tvOS** Jailbreak, Sideloading, Tweaks, Emulation, Downgrading & Power-User Megathread Wiki. | [ish4ra/EverythingApplePro](https://github.com/ish4ra/EverythingApplePro) |
 | **Android FOSS Starter Kit** | Practical starter pack for building a clean, privacy-friendly FOSS Android setup. | [ish4ra/android-foss-starter-kit](https://github.com/ish4ra/android-foss-starter-kit) |
 | **Unofficial LineageOS Install Guide** | Real-world step-by-step unofficial LineageOS installation & troubleshooting guide (Xiaomi POCO M3 / `citrus`). | [ish4ra/unofficial-lineageos-install-guide](https://github.com/ish4ra/unofficial-lineageos-install-guide) |
@@ -92,6 +100,7 @@ Always verify breaking Play Integrity changes, device-specific ROM threads, and 
 
 | Directory | Focus | Official Link |
 |---|---|---|
+| **FMHY — Mobile (freemediaheckyeah)** | Massive, actively vetted index of free Android streaming clients, FOSS utilities, audio tools, and safety warnings. | [fmhy.net/mobile](https://fmhy.net/mobile) · [FMHY/FMHY](https://github.com/FMHY/FMHY) |
 | **Awesome Shizuku** | 150+ verified non-root Android apps powered by Shizuku. | [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) |
 | **Awesome Android Root** | Community-maintained catalog of root managers, Zygisk modules, and LSPosed modules. | [awesome-android-root/awesome-android-root](https://github.com/awesome-android-root/awesome-android-root) |
 | **Android FOSS (`offa`)** | Long-running catalog of free and open-source Android applications. | [offa/android-foss](https://github.com/offa/android-foss) |
