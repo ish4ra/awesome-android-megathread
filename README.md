@@ -1,14 +1,14 @@
 <div align="center">
 
 <p>
-  <img src="assets/icons/magisk.png" width="30" height="30" alt="Magisk" />&nbsp;&nbsp;<img src="assets/icons/kernelsu.png" width="30" height="30" alt="KernelSU" />&nbsp;&nbsp;<img src="assets/icons/shizuku.png" width="30" height="30" alt="Shizuku" />&nbsp;&nbsp;<img src="assets/icons/fdroid.png" width="30" height="30" alt="F-Droid" />&nbsp;&nbsp;<img src="assets/icons/obtainium.png" width="30" height="30" alt="Obtainium" />&nbsp;&nbsp;<img src="assets/icons/revanced.png" width="30" height="30" alt="ReVanced" />&nbsp;&nbsp;<img src="assets/icons/lineageos.png" width="30" height="30" alt="LineageOS" />&nbsp;&nbsp;<img src="assets/icons/grapheneos.png" width="30" height="30" alt="GrapheneOS" />&nbsp;&nbsp;<img src="assets/icons/retroarch.png" width="30" height="30" alt="RetroArch" />&nbsp;&nbsp;<img src="assets/icons/termux.png" width="30" height="30" alt="Termux" />
+  <img src="assets/icons/magisk.png" width="30" height="30" alt="Magisk" />&nbsp;&nbsp;<img src="assets/icons/kernelsu.png" width="30" height="30" alt="KernelSU" />&nbsp;&nbsp;<img src="assets/icons/shizuku.png" width="30" height="30" alt="Shizuku" />&nbsp;&nbsp;<img src="assets/icons/fdroid.png" width="30" height="30" alt="F-Droid" />&nbsp;&nbsp;<img src="assets/icons/obtainium.png" width="30" height="30" alt="Obtainium" />&nbsp;&nbsp;<img src="assets/icons/morphe.png" width="30" height="30" alt="Morphe" />&nbsp;&nbsp;<img src="assets/icons/orvix.png" width="30" height="30" alt="Orvix" />&nbsp;&nbsp;<img src="assets/icons/nuvio.png" width="30" height="30" alt="Nuvio" />&nbsp;&nbsp;<img src="assets/icons/titanium.png" width="30" height="30" alt="Titanium Browser" />&nbsp;&nbsp;<img src="assets/icons/lineageos.png" width="30" height="30" alt="LineageOS" />&nbsp;&nbsp;<img src="assets/icons/grapheneos.png" width="30" height="30" alt="GrapheneOS" />&nbsp;&nbsp;<img src="assets/icons/retroarch.png" width="30" height="30" alt="RetroArch" />
 </p>
 
 <h1>Awesome Android Megathread</h1>
 
-<p><strong>The Complete A–Z Android Sideloading, FOSS Apps, Root, Custom ROMs, Shizuku, Magisk/KernelSU, Emulation, Ad-Blocking, Android TV, History &amp; Power-User Megathread Wiki</strong></p>
+<p><strong>The Complete A–Z Android Sideloading, FOSS Apps, Morphe Patching, Streaming Clients, Browsers, Password/2FA Vaults, Root, Custom ROMs, Shizuku, Emulation, Hidden Gems, Android TV &amp; Power-User Megathread Wiki</strong></p>
 
-<p><sub>Android 1.0 – Android 17 &nbsp;·&nbsp; 16 Megathread Sections &nbsp;·&nbsp; 15 Deep-Dive Wiki Chapters &nbsp;·&nbsp; 250+ Verified Upstream Tools, Apps &amp; Modules &nbsp;·&nbsp; Verified December 2026</sub></p>
+<p><sub>Android 1.0 – Android 17 &nbsp;·&nbsp; 17 Megathread Sections &nbsp;·&nbsp; 15 Deep-Dive Wiki Chapters &nbsp;·&nbsp; 350+ Verified Upstream Tools, Apps &amp; Modules &nbsp;·&nbsp; Verified December 2026</sub></p>
 
 </div>
 
@@ -25,50 +25,53 @@
 | **04** | [Rooting Suites, Zygisk, LSPosed & Play Integrity](#04--rooting-suites-zygisk-lsposed--play-integrity) | [03 Rooting & Modules Guide](docs/03-ROOTING-AND-MODULES-GUIDE.md) |
 | **05** | [Shizuku, ADB & Non-Root Power-User Toolkit](#05--shizuku-adb--non-root-power-user-toolkit) | [04 Shizuku & Non-Root Power](docs/04-SHIZUKU-ADB-AND-NON-ROOT-POWER.md) |
 | **06** | [Sideloading, FOSS App Stores, APK Verification & MicroG](#06--sideloading-foss-app-stores-apk-verification--microg) | [05 Sideloading & APK Ecosystem](docs/05-SIDELOADING-STORES-AND-APK-ECOSYSTEM.md) |
-| **07** | [Open-Source Patchers, YouTube/Music Clients & App Mods](#07--open-source-patchers-youtubemusic-clients--app-mods) | [06 Open-Source Patchers & Clients](docs/06-OPEN-SOURCE-PATCHES-AND-MODDED-CLIENTS.md) |
+| **07** | [Morphe Patching, Music/Lossless Clients, YouTube & App Mods](#07--morphe-patching-musiclossless-clients-youtube--app-mods) | [06 Morphe, Patchers & Clients](docs/06-OPEN-SOURCE-PATCHES-AND-MODDED-CLIENTS.md) |
 | **08** | [Custom ROMs, Project Treble GSIs & DeGoogling](#08--custom-roms-project-treble-gsis--degoogling) | [07 Custom ROMs & DeGoogling](docs/07-CUSTOM-ROMS-GSIS-AND-DEGOOGLING.md) |
 | **09** | [Curated Magisk, KernelSU & LSPosed Modules Directory](#09--curated-magisk-kernelsu--lsposed-modules-directory) | [08 80+ Root & LSPosed Modules](docs/08-MAGISK-KERNELSU-AND-LSPOSED-MODULES.md) |
 | **10** | [Emulation, Windows PC Gaming, Turnip Drivers & Streaming](#10--emulation-windows-pc-gaming-turnip-drivers--streaming) | [09 Emulation & Gaming Bible](docs/09-EMULATION-GAMING-AND-PC-PORTS.md) |
-| **11** | [Daily-Driver FOSS Media, Manga, Books, Security & Power Apps](#11--daily-driver-foss-media-manga-books-security--power-apps) | [10 FOSS Daily-Driver Apps](docs/10-FOSS-MEDIA-MANGA-BOOKS-AND-POWER-APPS.md) |
-| **12** | [System-Wide Ad-Blocking, Private DNS, Privacy & Networking](#12--system-wide-ad-blocking-private-dns-privacy--networking) | [11 Ad-Blocking & Networking](docs/11-ADBLOCKING-DNS-PRIVACY-AND-NETWORKING.md) |
-| **13** | [Android TV, Google TV, Tablets & Samsung DeX](#13--android-tv-google-tv-tablets--samsung-dex) | [12 Android TV & Tablets](docs/12-ANDROID-TV-GOOGLE-TV-AND-TABLETS.md) |
-| **14** | [Developer Tooling, Termux Linux & Security Research](#14--developer-tooling-termux-linux--security-research) | [14 Dev, Termux & RE](docs/14-DEVELOPER-TERMUX-AND-SECURITY-RESEARCH.md) |
-| **15** | [Bootloop Rescue, Unbricking, Safety & Legacy Android (2.3–10)](#15--bootloop-rescue-unbricking-safety--legacy-android-2310) | [13 Unbricking & Safety](docs/13-TROUBLESHOOTING-UNBRICKING-AND-SAFETY.md) · [15 Legacy](docs/15-LEGACY-ANDROID-AND-COMMUNITIES.md) |
-| **16** | [Communities, Subreddits, Wikis & Trackers](#16--communities-subreddits-wikis--trackers) | [15 Legacy & Communities](docs/15-LEGACY-ANDROID-AND-COMMUNITIES.md) |
+| **11** | [Streaming Clients, Manga/Anime/Books, Password/2FA Vaults & FOSS](#11--streaming-clients-mangaanimebooks-password2fa-vaults--foss) | [10 FOSS, Media & Hidden Gems](docs/10-FOSS-MEDIA-MANGA-BOOKS-AND-POWER-APPS.md) |
+| **12** | [Reddit's Best Underrated & Hidden-Gem Android Apps](#12--reddits-best-underrated--hidden-gem-android-apps) | [10 FOSS, Media & Hidden Gems](docs/10-FOSS-MEDIA-MANGA-BOOKS-AND-POWER-APPS.md) |
+| **13** | [Best Android Browsers, Ad-Blocking, Private DNS & VPNs](#13--best-android-browsers-ad-blocking-private-dns--vpns) | [11 Browsers, DNS & Privacy](docs/11-ADBLOCKING-DNS-PRIVACY-AND-NETWORKING.md) |
+| **14** | [Android TV, Google TV, Tablets & Samsung DeX](#14--android-tv-google-tv-tablets--samsung-dex) | [12 Android TV & Tablets](docs/12-ANDROID-TV-GOOGLE-TV-AND-TABLETS.md) |
+| **15** | [Developer Tooling, Termux Linux & Security Research](#15--developer-tooling-termux-linux--security-research) | [14 Dev, Termux & RE](docs/14-DEVELOPER-TERMUX-AND-SECURITY-RESEARCH.md) |
+| **16** | [Bootloop Rescue, Unbricking, Safety & Legacy Android (2.3–10)](#16--bootloop-rescue-unbricking-safety--legacy-android-2310) | [13 Unbricking & Safety](docs/13-TROUBLESHOOTING-UNBRICKING-AND-SAFETY.md) · [15 Legacy](docs/15-LEGACY-ANDROID-AND-COMMUNITIES.md) |
+| **17** | [Communities, Subreddits, FMHY & Trackers](#17--communities-subreddits-fmhy--trackers) | [15 Legacy & Communities](docs/15-LEGACY-ANDROID-AND-COMMUNITIES.md) |
 | **A–Z** | [Technical Glossary](GLOSSARY.md) · [Contributing Guide](CONTRIBUTING.md) | [MIT License](LICENSE) |
 
 ---
 
 ## Which Path Should You Take?
 
-Use this 10-second decision table before unlocking or flashing anything. **Golden rule:** never unlock a bootloader without backing up all data off-device first — and know that **non-root Shizuku + Private DNS + FOSS apps** already solves ~80% of power-user needs with zero Knox trip and zero Play Integrity headaches.
+Use this 10-second decision table before unlocking or flashing anything. **Golden rule:** never unlock a bootloader without backing up all data off-device first — and know that **non-root Shizuku + Private DNS + Morphe + FOSS apps** already solves ~80% of power-user needs with zero Knox trip and zero Play Integrity headaches.
 
 | Your Device & Goal | Best Path in December 2026 | Start Right Here |
 |---|---|---|
-| **Locked Phone (Samsung One UI 8+, OPPO/Vivo/Honor, US Carrier, or Daily Driver needing Banking/Wallet)** | **Zero-Root Stack:** `Private DNS` + `Shizuku` + `Canta` (debloat) + `Obtainium` + `Droid-ify` + `ReVanced Manager` + `RethinkDNS` | [Section 05](#05--shizuku-adb--non-root-power-user-toolkit) · [Section 06](#06--sideloading-foss-app-stores-apk-verification--microg) |
+| **Locked Phone (Samsung One UI 8+, OPPO/Vivo/Honor, US Carrier, or Daily Driver needing Banking/Wallet)** | **Zero-Root Stack:** `Private DNS` + `Shizuku` + `Canta` (debloat) + `Obtainium` + `Droid-ify` + `Morphe Manager` + `Titanium / IronFox` + `RethinkDNS` | [Section 05](#05--shizuku-adb--non-root-power-user-toolkit) · [Section 07](#07--morphe-patching-musiclossless-clients-youtube--app-mods) |
 | **Factory-Unlocked Google Pixel (Maximum Privacy & Security)** | Flash **GrapheneOS** via WebUSB (re-locks bootloader cleanly with full Verified Boot + **Sandboxed Google Play**) | [Section 08](#08--custom-roms-project-treble-gsis--degoogling) · [Chapter 07](docs/07-CUSTOM-ROMS-GSIS-AND-DEGOOGLING.md) |
 | **Unlocked Android 12–17 GKI Device (Pixel, Nothing, OnePlus, Fairphone, Motorola)** | Kernel-space root with **KernelSU** or **KernelSU-Next** (LKM mode) + **ReZygisk** / **Zygisk Next** + **LSPosed / Vector** + **BindHosts** | [Section 04](#04--rooting-suites-zygisk-lsposed--play-integrity) · [Chapter 03](docs/03-ROOTING-AND-MODULES-GUIDE.md) |
 | **Older / Non-GKI Unlocked Device or Universal Root** | **Magisk** (ramdisk patch) or **APatch** (binary kernel patch), or revive with **LineageOS** / **crDroid** | [Section 04](#04--rooting-suites-zygisk-lsposed--play-integrity) · [Section 08](#08--custom-roms-project-treble-gsis--degoogling) |
+| **Cinematic Streaming, Anime, Manga & Lossless Audio** | **Orvix** + **Nuvio** + **Stremio** + **CloudStream** + **Mihon** + **Anikku / AnymeX** + **Metrolist / Auxio / Seeker** | [Section 07](#07--morphe-patching-musiclossless-clients-youtube--app-mods) · [Section 11](#11--streaming-clients-mangaanimebooks-password2fa-vaults--foss) |
 | **Mobile Gaming, Retro Emulation & Windows PC Ports** | **RetroArch** + **Dolphin** + **Azahar** (3DS) + **NetherSX2** (PS2) + **Winlator** + **Mesa Turnip** (Snapdragon) + **Apollo/Artemis** | [Section 10](#10--emulation-windows-pc-gaming-turnip-drivers--streaming) · [Chapter 09](docs/09-EMULATION-GAMING-AND-PC-PORTS.md) |
-| **Android TV / Google TV (TCL, Sony, Shield, Streamer, Onn)** | **Projectivy Launcher** (ad-free home) + **SmartTube** (ad-free YouTube) + **Kodi / Stremio / Jellyfin** + **atvTools** + **Private DNS via ADB** | [Section 13](#13--android-tv-google-tv-tablets--samsung-dex) · [Chapter 12](docs/12-ANDROID-TV-GOOGLE-TV-AND-TABLETS.md) |
-| **Vintage Phone or Tablet (`Android 2.3 – 10`)** | Install `ISRG Root X1` SSL cert + **LineageOS Vanilla** or **F-Droid Archive / NewPipe / KOReader / RetroArch** | [Section 15](#15--bootloop-rescue-unbricking-safety--legacy-android-2310) · [Chapter 15](docs/15-LEGACY-ANDROID-AND-COMMUNITIES.md) |
+| **Android TV / Google TV (TCL, Sony, Shield, Streamer, Onn)** | **Projectivy Launcher** + **SmartTube** + **Orvix** + **Nuvio TV** + **Stremio / Kodi / Jellyfin** + **atvTools** + **Private DNS via ADB** | [Section 14](#14--android-tv-google-tv-tablets--samsung-dex) · [Chapter 12](docs/12-ANDROID-TV-GOOGLE-TV-AND-TABLETS.md) |
+| **Vintage Phone or Tablet (`Android 2.3 – 10`)** | Install `ISRG Root X1` SSL cert + **LineageOS Vanilla** or **F-Droid Archive / NewPipe / KOReader / RetroArch** | [Section 16](#16--bootloop-rescue-unbricking-safety--legacy-android-2310) · [Chapter 15](docs/15-LEGACY-ANDROID-AND-COMMUNITIES.md) |
 
 ---
 
 ## 01 · Essential Databases, Official Resources & Companion Repos
 
-> Bookmark these authoritative references and companion repositories before touching firmware, checking 2026 developer-verification policies, or replacing proprietary stock apps.
+> Bookmark these authoritative references, community megathreads, and companion repositories before touching firmware, checking 2026 developer-verification policies, or replacing proprietary stock apps.
 
 | Resource | Scope | Plain-English Explanation | Direct Verified Link |
 |---|---|---|---|
+| <img src="assets/icons/orvix.png" width="18" height="18" valign="middle" /> &nbsp;**Orvix (`ish4ra`)** | Flagship Media Hub | Cross-platform open-source (AGPL-3.0) Flutter cinematic media hub for Android, Android TV, Windows, macOS & iOS with multi-provider sources, cloud/debrid, Free P2P, `libmpv`, and smart/AI Sinhala subtitles. | [ish4ra/Orvix](https://github.com/ish4ra/Orvix) |
 | **EverythingApplePro (`ish4ra`)** | Sister iOS Wiki | Sister **A–Z iOS, iPadOS & tvOS** Jailbreak, Sideloading, Tweaks, Emulation, Downgrading & Power-User Megathread Wiki. | [ish4ra/EverythingApplePro](https://github.com/ish4ra/EverythingApplePro) |
 | **Android FOSS Starter Kit (`ish4ra`)** | Companion Repo | Practical starter kit for setting up a clean, privacy-friendly FOSS Android daily driver from scratch. | [ish4ra/android-foss-starter-kit](https://github.com/ish4ra/android-foss-starter-kit) |
 | **Unofficial LineageOS Install Guide (`ish4ra`)** | Companion Repo | Real-world step-by-step unofficial LineageOS installation & troubleshooting walkthrough (Xiaomi POCO M3 / `citrus`). | [ish4ra/unofficial-lineageos-install-guide](https://github.com/ish4ra/unofficial-lineageos-install-guide) |
 | **Apollo + Artemis Streaming Guide (`ish4ra`)** | Companion Repo | Complete setup, automatic virtual display matching, HDR tuning, and troubleshooting guide for PC-to-Android/TV game streaming. | [ish4ra/apollo-artemis-game-streaming-guide](https://github.com/ish4ra/apollo-artemis-game-streaming-guide) |
 | **Open-Source Alternatives (`ish4ra`)** | Companion Repo | Curated cross-platform directory of open-source & self-hosted replacements for proprietary apps and cloud services. | [ish4ra/open-source-alternatives](https://github.com/ish4ra/open-source-alternatives) |
+| **FMHY — Mobile (`freemediaheckyeah`)** | Community Index | The internet's largest community-vetted index of free Android streaming clients, FOSS utilities, audio tools, and safety notices. | [fmhy.net/mobile](https://fmhy.net/mobile) · [FMHY/FMHY](https://github.com/FMHY/FMHY) |
 | **Android SDK Platform Tools** | Official Google CLI | Official `adb` and `fastboot` binaries for Windows, macOS, and Linux — never download outdated copies from third-party blogs. | [developer.android.com](https://developer.android.com/tools/releases/platform-tools) |
-| **Google Pixel Factory Images** | Official Google | Official signed factory images and full OTA archives for restoring or unbricking every Google Pixel device. | [developers.google.com/android/images](https://developers.google.com/android/images) |
-| **Android Flash Tool (WebUSB)** | Official Google | Browser-based Google Pixel flasher that restores stock firmware or relocks bootloaders with zero CLI setup. | [flash.android.com](https://flash.android.com/) |
+| **Google Pixel Factory Images & Flash Tool** | Official Google | Official signed factory images, full OTAs, and browser-based WebUSB recovery tool for every Google Pixel. | [developers.google.com/android/images](https://developers.google.com/android/images) · [flash.android.com](https://flash.android.com/) |
 | **Android Developer Verification Docs** | Official Policy | Official rollout timeline and technical specs for Google's 2026–2027 Developer Verification & Advanced Sideloading Flow. | [developer.android.com/developer-verification](https://developer.android.com/developer-verification) |
 | **Keep Android Open** | Community Tracker | Independent advocacy coalition tracking sideloading restrictions and open-ecosystem developments worldwide. | [keepandroidopen.org](https://keepandroidopen.org/) |
 | **Privacy Guides — Android** | Reference Wiki | Independent, peer-reviewed security and privacy recommendations for Android OSes, browsers, DNS, and apps. | [privacyguides.org](https://www.privacyguides.org/en/android/) |
@@ -86,7 +89,7 @@ Use this 10-second decision table before unlocking or flashing anything. **Golde
 | **2013–2016: Xposed Golden Age & Exploits** | `Android 4.4 – 6.0` | **Xposed** (`GravityBox`, `Greenify`, `XPrivacy`), Dalvik → **ART**, `SELinux Enforcing`, `dm-verity`, **Towelroot** (`CVE-2014-3153`), **LineageOS** born Dec 2016. |
 | **2016–2021: Magisk Systemless & Treble** | `Android 7.0 – 11` | **Magisk** (`topjohnwu`), A/B seamless slots, **Project Treble & GSIs** (`phhusson`), **AVB 2.0**, **GrapheneOS**, `Super` dynamic partitions, Scoped Storage, **Zygisk**. |
 | **2021–2024: GKI, KernelSU & Shizuku Boom** | `Android 12 – 15` | **GKI 2.0**, `init_boot.img` split, **KernelSU** & **APatch**, **Shizuku** Wireless Debugging boom, **ReVanced**, **Mihon**, **Winlator** + Turnip drivers. |
-| **2025–2026: Android 16–17 Arms Race** | `Android 16 – 17` | **Android 16** (June 2025) & **Android 17** (June 2026), Play Integrity Android 13+ hardware enforcement, **Samsung One UI 8 removes OEM Unlocking**, **KernelSU-Next / SukiSU-Nova / ReZygisk / Vector**, and **Android Developer Verification** Wave 1 (Sept 30, 2026). |
+| **2025–2026: Android 16–17 Arms Race** | `Android 16 – 17` | **Android 16** (June 2025) & **Android 17** (June 2026), Play Integrity Android 13+ hardware enforcement, **Samsung One UI 8 removes OEM Unlocking**, **Morphe** rises past ReVanced, **Titanium Browser** rises, **KernelSU-Next / SukiSU-Nova / ReZygisk / Vector**, and **Android Developer Verification** Wave 1 (Sept 30, 2026). |
 
 ### Key Android Security & Architecture Milestones (`1.0 – 17`)
 
@@ -242,10 +245,10 @@ fastboot --set-active=a && fastboot reboot
 | **IzzyOnDroid Repository** | F-Droid Repo | Huge curated F-Droid-compatible repo hosting upstream developer-signed FOSS releases faster than the main F-Droid build queue. | [apt.izzysoft.de/fdroid](https://apt.izzysoft.de/fdroid/) |
 | **APKMirror** | Web Archive | Most trusted archive of untouched Play Store APKs with strict cryptographic signature verification against original developers. | [apkmirror.com](https://www.apkmirror.com/) |
 | **AppVerifier** | Stock Android | Open-source SHA-256 signing-certificate verifier confirming an APK matches its authentic upstream developer fingerprint before install. | [soupslurpr/AppVerifier](https://github.com/soupslurpr/AppVerifier) |
-| **AntiSplit-M** | Stock Android | Merges split APKs (`.apks` / `.xapk` / `.apkm` or installed apps) into a clean single universal `.apk` ready for ReVanced patching. | [AbdurazaaqMohammed/AntiSplit-M](https://github.com/AbdurazaaqMohammed/AntiSplit-M) |
+| **AntiSplit-M** | Stock Android | Merges split APKs (`.apks` / `.xapk` / `.apkm` or installed apps) into a clean single universal `.apk` for patchers and offline archiving. | [AbdurazaaqMohammed/AntiSplit-M](https://github.com/AbdurazaaqMohammed/AntiSplit-M) |
 | **SAI (Split APKs Installer)** | Stock / Shizuku / Root | Open-source utility for installing and exporting multi-file `.apks` split bundles cleanly. | [Aefyr/SAI](https://github.com/Aefyr/SAI) |
 | <img src="assets/icons/microg.png" width="18" height="18" valign="middle" /> &nbsp;**MicroG (`GmsCore`)** | Custom ROM (DeGoogled) | Open-source re-implementation of Google Play Services providing FCM push and maps APIs on DeGoogled Custom ROMs. | [microg/GmsCore](https://github.com/microg/GmsCore) |
-| **ReVanced GmsCore** | Stock Android (Non-Root) | Standalone MicroG build enabling Google account sign-in inside non-root ReVanced-patched YouTube & YouTube Music. | [ReVanced/GmsCore](https://github.com/ReVanced/GmsCore) |
+| **MicroG-RE & ReVanced GmsCore** | Stock Android (Non-Root) | Standalone MicroG builds (`MorpheApp/MicroG-RE` for Morphe; `ReVanced/GmsCore` for legacy ReVanced) enabling Google sign-in in non-root patched apps. | [MorpheApp/MicroG-RE](https://github.com/MorpheApp/MicroG-RE) · [ReVanced/GmsCore](https://github.com/ReVanced/GmsCore) |
 
 > [!NOTE]
 > **Android 13–17 Sideloading Quick Fixes:**
@@ -255,30 +258,44 @@ fastboot --set-active=a && fastboot reboot
 
 ---
 
-## 07 · Open-Source Patchers, YouTube/Music Clients & App Mods
+## 07 · Morphe Patching, Music/Lossless Clients, YouTube & App Mods
 
-> **Full Deep Dive:** [Chapter 06 — Safe DIY ReVanced/Morphe Workflows, Video/Music Clients & LSPosed App Mods](docs/06-OPEN-SOURCE-PATCHES-AND-MODDED-CLIENTS.md)
+> **Full Deep Dive:** [Chapter 06 — Morphe DIY Workflow, Music/Lossless FLAC Ecosystem, Audiophile Players & App Mods](docs/06-OPEN-SOURCE-PATCHES-AND-MODDED-CLIENTS.md)
 
-| Tool / Client | Requirement / Scope | Plain-English Explanation | Direct Verified Link |
+### APK Patchers (Morphe Leads 2026!)
+
+| Patcher | Requirement / Scope | Plain-English Explanation | Direct Verified Link |
 |---|---|---|---|
-| <img src="assets/icons/revanced.png" width="18" height="18" valign="middle" /> &nbsp;**ReVanced Manager** | Stock (non-root) or Root | Official on-device open-source patcher cleanly applying ad-free, SponsorBlock, RYD, and UI patches to official APKs (YouTube, YT Music, Reddit, X, Twitch, TikTok). | [revanced.app](https://revanced.app/) · [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) |
-| **ReVanced CLI** | PC (Windows / macOS / Linux) | Official command-line Java patcher for reproducible desktop APK patching and custom keystore signing. | [ReVanced/revanced-cli](https://github.com/ReVanced/revanced-cli) |
-| **Morphe Manager & Patches** | Stock (non-root) or Root | Fast-growing 2025–2026 open-source APK patching manager and active community patch suite (`11k+` stars) alongside ReVanced. | [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) · [morphe-patches](https://github.com/MorpheApp/morphe-patches) |
+| <img src="assets/icons/morphe.png" width="18" height="18" valign="middle" /> &nbsp;**Morphe Manager** | Stock (non-root) or Root | **2026 #1 On-Device Patcher (`11.9k+`★).** Built by former ReVanced contributors with native split APK patching, faster YouTube/YT Music/Reddit updates, and custom patch source support. | [morphe.software](https://morphe.software/) · [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) |
+| **Morphe Patches** | Morphe Core Bundle | Official open-source patch suite (`5.8k+`★) delivering ad-blocking, SponsorBlock, Return YouTube Dislike, Shorts removal, AMOLED themes, and Reddit tweaks. | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) |
+| **Morphe Desktop** | Windows / macOS / Linux | Official desktop patching tool for automated reproducible local APK patching and keystore backup. | [MorpheApp/morphe-desktop](https://github.com/MorpheApp/morphe-desktop) |
+| <img src="assets/icons/revanced.png" width="18" height="18" valign="middle" /> &nbsp;**ReVanced Manager & CLI** *(legacy / slower)* | Stock (non-root) or Root | Pioneering YouTube Vanced successor — slower cadence in late 2026 (`revanced-patches` DMCA'd on GitHub), still useful for legacy apps (X, Twitch, TikTok, Lightroom). | [revanced.app](https://revanced.app/) · [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) · [revanced-cli](https://github.com/ReVanced/revanced-cli) |
 | **anddea RVX Patches** | CLI / Custom Source | Active community continuation of ReVanced Extended patches adding granular UI toggles after `inotia00` archived. | [anddea/revanced-patches](https://github.com/anddea/revanced-patches) |
-| <img src="assets/icons/newpipe.png" width="18" height="18" valign="middle" /> &nbsp;**NewPipe** | Stock Android | Lightweight, zero-Google-account open-source YouTube, SoundCloud, PeerTube, and Bandcamp player with background play, PiP, and downloads. | [newpipe.net](https://newpipe.net/) · [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) |
-| **PipePipe** | Stock Android | Actively maintained NewPipe fork adding SponsorBlock, Return YouTube Dislike, Bilibili/Niconico support, and rapid extractor fixes (succeeds archived `Tubular`). | [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) |
+
+### Open-Source YouTube, Music, Lossless FLAC & Social Clients
+
+| Client / Tool | Requirement / Scope | Plain-English Explanation | Direct Verified Link |
+|---|---|---|---|
+| <img src="assets/icons/newpipe.png" width="18" height="18" valign="middle" /> &nbsp;**NewPipe** | Stock Android (FOSS) | Lightweight, zero-Google-account open-source YouTube, SoundCloud, PeerTube, and Bandcamp player with background play, PiP, and downloads. | [newpipe.net](https://newpipe.net/) · [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) |
+| **PipePipe** | Stock Android (FOSS) | Actively maintained NewPipe fork adding SponsorBlock, Return YouTube Dislike, Bilibili/Niconico support, and fast extractor fixes (succeeds archived `Tubular`). | [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) |
 | **Grayjay** | Stock Android (by FUTO) | Creator-first universal video client combining YouTube, Twitch, PeerTube, Odysee, Rumble, and Patreon into one local ad-free feed. | [grayjay.app](https://grayjay.app/) · [futo-org/grayjay-android](https://github.com/futo-org/grayjay-android) |
-| **Metrolist** | Stock Android | Sleek Material 3 open-source YouTube Music client (`16k+` stars) with synced lyrics, account library sync, offline caching, and Android Auto. | [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) |
-| **OuterTune** | Stock Android | Polished fork of `InnerTune` blending YouTube Music streaming with full local audio library playback and synced lyrics. | [OuterTune/OuterTune](https://github.com/OuterTune/OuterTune) |
-| **SimpMusic** | Stock Android | Feature-rich FOSS YouTube Music client with SponsorBlock music-segment skipping, Spotify playlist import, and synchronized lyrics. | [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic) |
-| **Harmony Music** | Stock Android / Desktop | Cross-platform Flutter YouTube Music streaming client with dynamic theming, equalizer, and offline caching. | [anandnet/Harmony-Music](https://github.com/anandnet/Harmony-Music) |
-| **Kreate** | Stock Android | Clean Compose open-source music client actively continuing the archived `RiMusic` / `ViMusic` lineage. | [knighthat/Kreate](https://github.com/knighthat/Kreate) |
-| <img src="assets/icons/seal.png" width="18" height="18" valign="middle" /> &nbsp;**Seal** | Stock Android | Material You open-source `yt-dlp` GUI downloading video, audio, subtitles, and metadata from 1,000+ platforms cleanly. | [JunkFood02/Seal](https://github.com/JunkFood02/Seal) |
-| **YTDLnis** | Stock Android | Power-user `yt-dlp` Android downloader supporting concurrent batch queues, custom format selection, cookies, and scheduled downloads. | [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) |
-| **Revenge** | Stock or Root | **2026 Discord Mod Standard.** Modern open-source React Native Discord Android mod continuing after `Bunny` archived, with full plugin/theme support. | [revenge-mod/revenge-manager](https://github.com/revenge-mod/revenge-manager) |
-| **Aliucord** | Stock Android | Classic native-Kotlin Discord mod targeting ultra-fast pre-React-Native Discord `126.21`, ideal for older or low-RAM phones. | [Aliucord/Aliucord](https://github.com/Aliucord/Aliucord) |
-| **WaEnhancer** | Root + LSPosed | Open-source LSPosed module enhancing official unmodified WhatsApp with anti-revoke, privacy toggles, media quality boost, and theming. | [Waenhancer-Dev/WaEnhancer](https://github.com/Waenhancer-Dev/WaEnhancer) |
-| **Instafel** | Stock Android | Open-source Instagram Alpha updater and developer-flag manager unlocking hidden official Instagram tweaks cleanly. | [mamiiblt/instafel](https://github.com/mamiiblt/instafel) |
+| **Metrolist** | Stock Android (FOSS) | **2026 #1 FOSS YT Music Client (`16.5k+`★).** Material 3 UI, synced lyrics, account library sync, offline caching, and Android Auto. | [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) |
+| **OuterTune** | Stock Android (FOSS) | Polished `InnerTune` fork blending YouTube Music streaming with full local audio library playback and synced lyrics. | [OuterTune/OuterTune](https://github.com/OuterTune/OuterTune) |
+| **SimpMusic** | Stock Android (FOSS) | Feature-rich YouTube Music client with SponsorBlock music-segment skipping, Spotify playlist import, and synchronized lyrics. | [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic) |
+| **BloomeeTunes** | Stock Android (FOSS) | Cross-platform ad-free music streaming client pulling tracks & synced lyrics across multiple music backends with offline caching. | [HemantKArya/BloomeeTunes](https://github.com/HemantKArya/BloomeeTunes) |
+| **Harmony Music & Kreate** | Stock Android (FOSS) | Clean open-source YouTube Music clients (`Kreate` actively succeeds archived `RiMusic`/`ViMusic`). | [anandnet/Harmony-Music](https://github.com/anandnet/Harmony-Music) · [knighthat/Kreate](https://github.com/knighthat/Kreate) |
+| **Echo & Spotube** | Stock Android (FOSS) | Modular extension music player (`Echo`) and `51k+`★ Spotify-metadata + pluggable audio provider client (`Spotube`, supports DAB/YouTube). | [brahmkshatriya/echo](https://github.com/brahmkshatriya/echo) · [team-spotube/spotube](https://github.com/team-spotube/spotube) |
+| **Seeker (Soulseek Android)** | Stock Android (FOSS) | Open-source Android client for the legendary **Soulseek P2P network** — prized by audiophiles for discovering rare lossless FLAC albums. | [jackBonadies/SeekerAndroid](https://github.com/jackBonadies/SeekerAndroid) |
+| **SpotiFLAC** *(GitHub DMCA Oct 2026)* | Android / Desktop | Famous Spotify-playlist-to-FLAC downloader; public GitHub repos were taken down Oct 20, 2026 via Spotify legal notice — track updates & lossless alternatives (`Lucida`, `Soulseek/Seeker`) at `r/SpotiFLAC` & FMHY Audio. | [reddit.com/r/SpotiFLAC](https://www.reddit.com/r/SpotiFLAC/) · [FMHY Audio](https://fmhy.net/audio) |
+| <img src="assets/icons/auxio.png" width="18" height="18" valign="middle" /> &nbsp;**Auxio** | Local Music (FOSS) | Ultra-clean Material 3 ExoPlayer local music player with strict multi-artist metadata parsing and ReplayGain. | [OxygenCobalt/Auxio](https://github.com/OxygenCobalt/Auxio) |
+| <img src="assets/icons/namida.png" width="18" height="18" valign="middle" /> &nbsp;**Namida** | Hybrid Music/Video (FOSS) | Gorgeous Flutter player (`7.2k+`★) unifying offline FLAC/MP3 libraries with YouTube streaming, synced lyrics, and history stats. | [namidaco/namida](https://github.com/namidaco/namida) |
+| **Booming Music / Metro / Finamp** | Local & Jellyfin Music (FOSS) | Rising 2026 `r/fossdroid` local player (`Booming Music`), clean FOSS `Retro Music` fork (`Metro`), and Jellyfin music player (`Finamp`). | [BoomingMusic](https://github.com/mardous/BoomingMusic) · [Metro](https://github.com/MuntashirAkon/Metro) · [Finamp](https://github.com/finamp-app/finamp) |
+| **Symfonium / Musicolet / Poweramp** | Audiophile Players | Top Reddit local/server players (`Symfonium` for Plex/Jellyfin/Subsonic + bit-perfect USB DAC; `Musicolet` offline multi-queue zero-internet; `Poweramp` parametric EQ). | [symfonium.app](https://symfonium.app/) · [powerampapp.com](https://powerampapp.com/) |
+| **Pano Scrobbler & Wavelet** | Audio Companions | Open-source Last.fm/ListenBrainz scrobbler (`Pano Scrobbler`) and AutoEQ headphone equalizer (`Wavelet`) with 4,000+ measured curves. | [pano-scrobbler](https://github.com/kawaiiDango/pano-scrobbler) · [Wavelet](https://github.com/pittvandewitt/Wavelet) |
+| <img src="assets/icons/seal.png" width="18" height="18" valign="middle" /> &nbsp;**Seal & YTDLnis** | Video/Audio Downloaders (FOSS) | Elite Material You `yt-dlp` GUIs downloading video, audio, subtitles, and metadata from 1,000+ sites (`YTDLnis` adds concurrent batch queues). | [JunkFood02/Seal](https://github.com/JunkFood02/Seal) · [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) |
+| **Revenge & Aliucord** | Discord Mods (FOSS) | Active open-source React Native Discord mod (`Revenge`, succeeding archived `Bunny`) and ultra-fast legacy native Discord mod (`Aliucord`). | [revenge-manager](https://github.com/revenge-mod/revenge-manager) · [Aliucord](https://github.com/Aliucord/Aliucord) |
+| **RedReader & Continuum** | Reddit Clients (FOSS) | Accessibility-exempt zero-ad Reddit client (`RedReader`) and active `Infinity` fork using your personal API key (`Continuum`). | [RedReader](https://github.com/QuantumBadger/RedReader) · [Continuum](https://github.com/cygnusx-1-org/continuum) |
+| **WaEnhancer & Instafel** | WhatsApp & Instagram Mods | Open-source LSPosed module for official WhatsApp (`WaEnhancer`) and official Instagram Alpha developer-flag manager (`Instafel`). | [WaEnhancer](https://github.com/Waenhancer-Dev/WaEnhancer) · [Instafel](https://github.com/mamiiblt/instafel) |
 
 ---
 
@@ -324,7 +341,7 @@ fastboot --set-active=a && fastboot reboot
 | **Neo Backup** | Root | Audited open-source full app + data + split APK + permission backup utility (modern spiritual successor to Titanium Backup). | [NeoApplications/Neo-Backup](https://github.com/NeoApplications/Neo-Backup) |
 | **BindHosts** | Root (`KSU / APatch / Magisk`) | Ultra-lightweight WebUI systemless `/etc/hosts` ad-blocking module designed specifically for KernelSU/APatch stealth unmounting. | [bindhosts/bindhosts](https://github.com/bindhosts/bindhosts) |
 | **Re-Malwack** | Root (`KSU / APatch / Magisk`) | Fast WebUI-managed hosts ad, tracker, and malware blocker with scheduled list updates and custom allowlisting. | [ZG089/Re-Malwack](https://github.com/ZG089/Re-Malwack) |
-| **Zygisk-Detach** | Root + Zygisk | Detaches root-mounted ReVanced apps from Google Play Store so Play never silently overwrites them. | [j-hc/zygisk-detach](https://github.com/j-hc/zygisk-detach) |
+| **Zygisk-Detach** | Root + Zygisk | Detaches root-mounted patched apps from Google Play Store so Play never silently overwrites them. | [j-hc/zygisk-detach](https://github.com/j-hc/zygisk-detach) |
 | **UpdateLocker** | Root + LSPosed | Blocks Google Play Store and Aurora Store from auto-updating specific apps you want pinned. | [Xposed-Modules-Repo/UpdateLocker](https://github.com/Xposed-Modules-Repo/ru.mike.updatelocker) |
 | **CorePatch** | Root + LSPosed | Disables APK signature checks so you can downgrade apps without wiping data or install differently signed builds cleanly. | [LSPosed/CorePatch](https://github.com/LSPosed/CorePatch) |
 | **DisableFlagSecure** | Root + LSPosed | Restores screenshot and screen-recording capability inside apps that arbitrarily enforce `FLAG_SECURE`. | [LSPosed/DisableFlagSecure](https://github.com/LSPosed/DisableFlagSecure) |
@@ -333,13 +350,9 @@ fastboot --set-active=a && fastboot reboot
 | **ChromeXt** | Root + LSPosed | Injects UserScripts (Tampermonkey/Violentmonkey), DevTools, and cosmetic filters into stock Chromium Android browsers. | [JingMatrix/ChromeXt](https://github.com/JingMatrix/ChromeXt) |
 | **AlwaysTrustUserCerts** | Root (`Android 14–17 APEX`) | Automatically moves user-installed proxy CA certificates into Android's System CA store for HTTPS debugging. | [NVISOsecurity/AlwaysTrustUserCerts](https://github.com/NVISOsecurity/AlwaysTrustUserCerts) |
 | **MSD (Mass Storage Device)** | Root (`USB configfs`) | Turns your rooted Android phone into a bootable USB flash drive / virtual CD-ROM to boot Linux or Windows ISOs on PCs. | [chenxiaolong/MSD](https://github.com/chenxiaolong/MSD) |
-| **Smartspacer** | Stock / Shizuku / Root | Upgrades Pixel *At a Glance* (or brings it to any launcher) with modular plugins, widgets, and smart complications. | [KieronQuinn/Smartspacer](https://github.com/KieronQuinn/Smartspacer) |
-| **Tap, Tap** | Stock / Shizuku | Ports Pixel's double/triple back-tap hardware gesture engine to any ARM64 Android phone. | [KieronQuinn/TapTap](https://github.com/KieronQuinn/TapTap) |
-| **Ambient Music Mod** | Root / Shizuku | Ports Google Pixel's offline *Now Playing* song-recognition engine and lockscreen widget to non-Pixel devices. | [KieronQuinn/AmbientMusicMod](https://github.com/KieronQuinn/AmbientMusicMod) |
-| **Pixel Launcher Mods** | Root | Adds custom icon packs, hidden apps, and widget customization directly to stock Google Pixel Launcher. | [KieronQuinn/PixelLauncherMods](https://github.com/KieronQuinn/PixelLauncherMods) |
-| **YAMF** | Root + LSPosed | Launches any Android app in resizable floating desktop-style multi-windows over virtual displays. | [duzhaokun123/YAMF](https://github.com/duzhaokun123/YAMF) |
-| **RSAF (rclone SAF)** | Stock / Root | Mounts 40+ `rclone` cloud & network remotes (S3, WebDAV, SFTP, Drive) directly inside Android's native file picker. | [chenxiaolong/RSAF](https://github.com/chenxiaolong/RSAF) |
-| **Custota** | Root System App | Installs custom `avbroot`-signed or self-hosted A/B OTA updates cleanly from Android Settings. | [chenxiaolong/Custota](https://github.com/chenxiaolong/Custota) |
+| **Smartspacer & Tap, Tap** | Stock / Shizuku / Root | Upgrades Pixel *At a Glance* (`Smartspacer`) and ports Pixel double/triple back-tap hardware gestures (`Tap, Tap`) to any ARM64 phone. | [Smartspacer](https://github.com/KieronQuinn/Smartspacer) · [TapTap](https://github.com/KieronQuinn/TapTap) |
+| **Ambient Music Mod & Pixel Launcher Mods** | Root / Shizuku | Ports Pixel's offline *Now Playing* song engine (`Ambient Music Mod`) and adds icon packs/tweaks to Pixel Launcher. | [AmbientMusicMod](https://github.com/KieronQuinn/AmbientMusicMod) · [PixelLauncherMods](https://github.com/KieronQuinn/PixelLauncherMods) |
+| **YAMF / RSAF / Custota** | Root / LSPosed | Floating desktop multi-windows (`YAMF`), 40+ `rclone` cloud drives in SAF (`RSAF`), and custom `avbroot` OTA installs (`Custota`). | [YAMF](https://github.com/duzhaokun123/YAMF) · [RSAF](https://github.com/chenxiaolong/RSAF) · [Custota](https://github.com/chenxiaolong/Custota) |
 
 ### Classic Xposed Hall of Fame (Historical Legends)
 
@@ -368,7 +381,7 @@ fastboot --set-active=a && fastboot reboot
 | <img src="assets/icons/dolphin.png" width="18" height="18" valign="middle" /> &nbsp;**Dolphin Emulator** | GameCube & Wii (Stock) | Gold-standard GameCube & Wii emulator supporting custom Mesa Turnip GPU drivers, HD texture packs, and motion-control mapping. | [dolphin-emu.org](https://dolphin-emu.org/) · [dolphin-emu/dolphin](https://github.com/dolphin-emu/dolphin) |
 | <img src="assets/icons/azahar.png" width="18" height="18" valign="middle" /> &nbsp;**Azahar** | Nintendo 3DS (Stock) | **2026 3DS Gold Standard.** Open-source successor unifying Lime3DS & PabloMK7 Citra with Vulkan and Adreno Turnip support. | [azahar-emu.org](https://azahar-emu.org/) · [azahar-emu/azahar](https://github.com/azahar-emu/azahar) |
 | **NetherSX2** | PlayStation 2 (Stock) | Clean community patcher removing ads and restoring frontend launcher support + GameDB fixes on top of final `AetherSX2`. | [Trixarian/NetherSX2-patch](https://github.com/Trixarian/NetherSX2-patch) |
-| **ARMSX2** | PlayStation 2 (Stock) | Emerging 2025–2026 open-source ARM64 PS2 emulator (`2.9k+` stars) rebuilding open-source Android PS2 emulation from scratch. | [ARMSX2/ARMSX2](https://github.com/ARMSX2/ARMSX2) |
+| **ARMSX2** | PlayStation 2 (Stock) | Emerging 2025–2026 open-source ARM64 PS2 emulator (`2.9k+`★) rebuilding open-source Android PS2 emulation from scratch. | [ARMSX2/ARMSX2](https://github.com/ARMSX2/ARMSX2) |
 | **Cemu Android** | Nintendo Wii U (Stock) | Official Android port of the open-source Wii U emulator supporting Vulkan and custom Adreno Turnip drivers. | [SSimco/Cemu](https://github.com/SSimco/Cemu) |
 | **Vita3K Android** | PlayStation Vita (Stock) | The only functional open-source PS Vita emulator for Android, with Vulkan and custom Turnip driver support. | [vita3k.org](https://vita3k.org/) · [Vita3K/Vita3K-Android](https://github.com/Vita3K/Vita3K-Android) |
 | **Eden / Citron / Sudachi** | Nintendo Switch (Snapdragon + Turnip) | Active 2025–2026 community Switch emulation forks continuing optimization and Turnip driver support on flagship Android devices. | [eden-emu.dev](https://eden-emu.dev/) · [r/EmulationOnAndroid](https://www.reddit.com/r/EmulationOnAndroid/) |
@@ -376,68 +389,118 @@ fastboot --set-active=a && fastboot reboot
 | <img src="assets/icons/winlator.png" width="18" height="18" valign="middle" /> &nbsp;**Winlator** | Windows x86/x64 PC (Stock) | Runs DRM-free desktop Windows PC games natively on Android via Wine, Box64, DXVK/VKD3D, and Mesa Turnip drivers. | [brunodev85/winlator](https://github.com/brunodev85/winlator) |
 | **GameNative** | Windows / Steam PC (Stock) | Open-source Steam-integrated Android container runner launching your legal Steam library directly on Android with Proton/Box64/Turnip. | [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative) |
 | **Mesa Turnip Adreno Drivers** | Snapdragon Adreno 6xx/7xx | Open-source Freedreno Vulkan drivers loadable inside emulators (no root!) to fix rendering glitches and boost FPS over stock Qualcomm drivers. | [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) |
-| **ES-DE (EmulationStation)** | Console Frontend (Paid, FOSS) | Gold-standard console frontend featuring rich box-art themes, video previews, built-in scraper, and standalone emulator launchers. | [es-de.org](https://es-de.org/) |
-| **Daijishō** | Console Frontend (Free) | Hugely popular zero-cost Android retro frontend with platform wallpapers, RetroAchievements dashboard, and clean folder scraping. | [TapiocaFox/Daijishou](https://github.com/TapiocaFox/Daijishou) |
-| **Pegasus Frontend** | Console Frontend (FOSS) | Ultra-fast, lightweight Qt-based multi-platform frontend supporting custom QML themes. | [mmatyas/pegasus-frontend](https://github.com/mmatyas/pegasus-frontend) |
-| **Apollo + Artemis** | PC → Android / TV Streaming | **2026 Streaming Gold Standard:** Sunshine/Moonlight fork with automatic Virtual Display matching (`120 Hz` / exact aspect ratio, no dummy plug). | [ClassicOldSong/Apollo](https://github.com/ClassicOldSong/Apollo) · [Artemis](https://github.com/ClassicOldSong/moonlight-android) |
-| **Sunshine + Moonlight** | PC → Android / TV Streaming | Battle-tested upstream open-source GameStream host & client supporting NVIDIA, AMD, and Intel GPUs. | [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) · [Moonlight](https://github.com/moonlight-stream/moonlight-android) |
+| **ES-DE / Daijishō / Pegasus** | Console Frontends (Stock) | Console-style couch/handheld launchers scraping box art, video previews, and launching RetroArch & standalone emulators seamlessly. | [es-de.org](https://es-de.org/) · [Daijishou](https://github.com/TapiocaFox/Daijishou) · [Pegasus](https://github.com/mmatyas/pegasus-frontend) |
+| **Apollo + Artemis / Sunshine + Moonlight** | PC → Android / TV Streaming | Ultra-low-latency 4K/120Hz local & remote game streaming (`Apollo` adds automatic Virtual Display matching — no HDMI dummy plug needed!). | [ClassicOldSong/Apollo](https://github.com/ClassicOldSong/Apollo) · [Artemis](https://github.com/ClassicOldSong/moonlight-android) · [Sunshine](https://github.com/SunshineStream/Sunshine) |
 | **Chiaki-NG** | PS4 / PS5 → Android Streaming | Open-source PlayStation Remote Play client supporting DualSense haptics, HDR, high bitrates, and any controller. | [chiaki-ng/chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) |
-| **Amethyst (Android)** | Minecraft Java (Stock) | Actively maintained open-source successor to archived `PojavLauncher`, running modded Minecraft: Java Edition (Fabric/Forge/Sodium) natively. | [AngelAuraMC/Amethyst-Android](https://github.com/AngelAuraMC/Amethyst-Android) |
-| **Zalith Launcher 2** | Minecraft Java (Stock) | Polished, actively developed Minecraft Java Android launcher (`2.4k+` stars) with built-in modpack installer and renderer controls. | [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) |
+| **Amethyst & Zalith Launcher 2** | Minecraft Java (Stock) | Actively maintained open-source Minecraft: Java Edition Android launchers succeeding archived `PojavLauncher`, with full Fabric/Forge mod support. | [Amethyst-Android](https://github.com/AngelAuraMC/Amethyst-Android) · [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) |
 
 ---
 
-## 11 · Daily-Driver FOSS Media, Manga, Books, Security & Power Apps
+## 11 · Streaming Clients, Manga/Anime/Books, Password/2FA Vaults & FOSS
 
-> **Full Deep Dive:** [Chapter 10 — Complete Daily-Driver FOSS Suite, Fossify Replacements & Power Utilities](docs/10-FOSS-MEDIA-MANGA-BOOKS-AND-POWER-APPS.md)
+> **Full Deep Dive:** [Chapter 10 — Complete Streaming Hubs, Anime/Manga/Novel Readers, Security Vaults & Fossify Suite](docs/10-FOSS-MEDIA-MANGA-BOOKS-AND-POWER-APPS.md)
+
+### Cinematic Streaming Hubs, Self-Hosted Media, Manga, Anime, Novels & Debrid
 
 | App | Category / Scope | Plain-English Explanation | Direct Verified Link |
 |---|---|---|---|
-| <img src="assets/icons/mihon.png" width="18" height="18" valign="middle" /> &nbsp;**Mihon** | Manga / Comics (Stock) | Flagship open-source Tachiyomi successor for local CBZ/CBR and modular extension manga reading with AniList/MAL tracking. | [mihon.app](https://mihon.app/) · [mihonapp/mihon](https://github.com/mihonapp/mihon) |
-| **Komikku** | Manga / Comics (Stock) | Feature-rich Mihon fork adding dynamic cover themes, smart double-page spread cropping, and recommendation enhancements. | [komikku-app/komikku](https://github.com/komikku-app/komikku) |
-| **Anikku & Animetail** | Anime + Manga (Stock) | Active open-source forks continuing development after upstream `Aniyomi` archived. | [komikku-app/anikku](https://github.com/komikku-app/anikku) · [Animetailapp/Animetail](https://github.com/Animetailapp/Animetail) |
-| **CloudStream** | Media Hub (Stock / TV) | Zero-ad open-source streaming hub supporting modular user-installed repositories, custom ExoPlayer subtitles, and AniList sync. | [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) |
-| **Stremio** | Media Hub (Stock / TV) | Cross-platform media center organizing movies, TV shows, and community add-ons with instant cloud watch-progress sync. | [stremio.com](https://www.stremio.com/) |
-| <img src="assets/icons/jellyfin.png" width="18" height="18" valign="middle" /> &nbsp;**Jellyfin Android** | Self-Hosted Media (Stock) | Official 100% open-source client for your self-hosted Jellyfin media server with zero subscription paywalls. | [jellyfin/jellyfin-android](https://github.com/jellyfin/jellyfin-android) |
-| **Findroid** | Self-Hosted Media (Stock) | Snappy native Kotlin third-party Jellyfin client adding offline downloads, `mpv` playback engine, and Material 3 design. | [jarnedemeulemeester/findroid](https://github.com/jarnedemeulemeester/findroid) |
-| **mpv-android** | Video Player (Stock) | Mobile port of desktop `mpv` offering unmatched `ASS/SSA` anime subtitle rendering and customizable `mpv.conf` playback. | [mpv-android/mpv-android](https://github.com/mpv-android/mpv-android) |
-| **Nova Video Player** | Video Player (Stock / TV) | Open-source video player automatically scraping movie posters, streaming SMB/SFTP/WebDAV NAS shares, and fetching subtitles. | [nova-video-player/aos-AVP](https://github.com/nova-video-player/aos-AVP) |
-| **VLC for Android** | Video Player (Stock / TV) | Battle-tested universal open-source media player handling virtually every codec, DVD ISO, and network stream ever made. | [videolan/vlc-android](https://github.com/videolan/vlc-android) |
-| **LibreTorrent** | Torrents (Stock) | Clean, ad-free open-source BitTorrent client with DHT, sequential streaming, RSS feeds, and VPN/proxy binding. | [proninyaroslav/libretorrent](https://github.com/proninyaroslav/libretorrent) |
-| **AntennaPod** | Podcasts (Stock) | Gold-standard open-source podcast player featuring silence trimming, variable speed, chapter markers, and OPML export. | [AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod) |
-| **KOReader** | E-Books & PDFs (Stock / E-Ink) | Power-user FOSS EPUB/PDF/DjVu reader with smart PDF column reflow, margin auto-crop, and E-Ink optimization. | [koreader/koreader](https://github.com/koreader/koreader) |
-| **Librera Reader** | E-Books & PDFs (Stock) | Feature-rich open-source reader with hands-free auto-scroll, text-to-speech, and OPDS book server support. | [foobnix/LibreraReader](https://github.com/foobnix/LibreraReader) |
+| <img src="assets/icons/orvix.png" width="18" height="18" valign="middle" /> &nbsp;**Orvix** | Cinematic Media Hub (Android / TV / Desktop, AGPL-3.0) | Open-source Flutter media platform (`ish4ra/Orvix`) uniting movie/TV discovery, configurable multi-provider sources, cloud/debrid, Free P2P playback, `libmpv` native playback, and smart/AI Sinhala subtitles. | [ish4ra/Orvix](https://github.com/ish4ra/Orvix) |
+| <img src="assets/icons/nuvio.png" width="18" height="18" valign="middle" /> &nbsp;**Nuvio (Mobile & TV)** | Modular Media Hub (Android / TV / iOS, FOSS) | **2026 FMHY Star (`9k+` combined ★).** Clean open-source "bring your own sources" streaming app supporting Stremio plugins, artwork, subtitles, and cross-screen progress sync. | [NuvioMedia/NuvioMobile](https://github.com/NuvioMedia/NuvioMobile) · [NuvioTV](https://github.com/NuvioMedia/NuvioTV) |
+| <img src="assets/icons/stremio.png" width="18" height="18" valign="middle" /> &nbsp;**Stremio** | Modular Media Hub (Stock / TV) | Cross-platform media center organizing movies, TV shows, and community/debrid add-ons with instant cloud watch-progress sync. | [stremio.com](https://www.stremio.com/) · [Stremio/stremio-web](https://github.com/Stremio/stremio-web) |
+| <img src="assets/icons/cloudstream.png" width="18" height="18" valign="middle" /> &nbsp;**CloudStream** | Modular Media Hub (Stock / TV, FOSS) | Zero-ad open-source streaming hub supporting user-installed extension repositories, custom ExoPlayer subtitles, downloads, and AniList sync. | [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) |
+| <img src="assets/icons/jellyfin.png" width="18" height="18" valign="middle" /> &nbsp;**Jellyfin / Streamyfin / Findroid** | Self-Hosted Media (FOSS) | Official Jellyfin client + two standout community clients (`Streamyfin` Flutter with Jellyseerr/offline transcode; `Findroid` Kotlin + `mpv`). | [jellyfin-android](https://github.com/jellyfin/jellyfin-android) · [streamyfin](https://github.com/streamyfin/streamyfin) · [findroid](https://github.com/jarnedemeulemeester/findroid) |
+| **Seanime** | Self-Hosted Anime Server (FOSS) | Open-source anime & manga media server (`4.4k+`★) bridging local libraries, torrent streaming, and AniList/MAL tracking cleanly. | [5rahim/seanime](https://github.com/5rahim/seanime) |
+| **mpv-android / Nova / VLC** | Video Players (Stock / TV, FOSS) | Elite open-source local & NAS video players (`mpv` for ASS anime subs, `Nova` for poster scraping & SMB, `VLC` for universal codecs). | [mpv-android](https://github.com/mpv-android/mpv-android) · [Nova](https://github.com/nova-video-player/aos-AVP) · [VLC](https://github.com/videolan/vlc-android) |
+| <img src="assets/icons/mihon.png" width="18" height="18" valign="middle" /> &nbsp;**Mihon & Komikku** | Manga / Comics (FOSS) | Flagship open-source Tachiyomi successors for local CBZ/CBR and modular extension manga reading with AniList/MAL tracking. | [mihonapp/mihon](https://github.com/mihonapp/mihon) · [komikku-app/komikku](https://github.com/komikku-app/komikku) |
+| **TachiyomiSY / TachiyomiJ2K / Neko** | Manga Forks (FOSS) | Power-user Tachiyomi forks (`SY` library merging/metadata, `J2K` signature UI, `Neko` dedicated MangaDex reader). | [TachiyomiSY](https://github.com/jobobby04/TachiyomiSY) · [TachiyomiJ2K](https://github.com/Jays2Kings/tachiyomiJ2K) · [Neko](https://github.com/nekomangaorg/Neko) |
+| **Anikku / Animetail / AnymeX / Shiru** | Anime Clients (FOSS) | Active anime clients succeeding archived `Aniyomi` (`Anikku`, `Animetail`), AniList-first `AnymeX`, and torrent-streaming `Shiru` (Miru fork). | [Anikku](https://github.com/komikku-app/anikku) · [Animetail](https://github.com/Animetailapp/Animetail) · [AnymeX](https://github.com/RyanYuuki/AnymeX) · [Shiru](https://github.com/RockinChaos/Shiru) |
+| **LNReader & QuickNovel** | Light Novels (FOSS) | Open-source Android light-novel & web-novel readers with modular extensions, TTS read-aloud, and EPUB export. | [LNReader/lnreader](https://github.com/LNReader/lnreader) · [QuickNovel](https://github.com/LagradOst/QuickNovel) |
+| **KOReader / Readest / Koodo / Librera** | E-Books & PDFs (FOSS) | Top FOSS readers (`KOReader` for PDF reflow/E-Ink, `Readest` `27k+`★ cross-device sync, `Koodo` `29k+`★, `Librera` OPDS). | [KOReader](https://github.com/koreader/koreader) · [Readest](https://github.com/readest/readest) · [Koodo](https://github.com/koodo-reader/koodo-reader) · [Librera](https://github.com/foobnix/LibreraReader) |
+| **Audiobookshelf & AntennaPod** | Audiobooks & Podcasts (FOSS) | Self-hosted audiobook powerhouse (`Audiobookshelf`) and gold-standard zero-tracking podcast manager (`AntennaPod`). | [audiobookshelf-app](https://github.com/advplyr/audiobookshelf-app) · [AntennaPod](https://github.com/AntennaPod/AntennaPod) |
+| **Unchained / LibreTorrent / qBitController** | Debrid & Torrents (FOSS) | Open-source Real-Debrid client (`Unchained`), zero-ad BitTorrent client (`LibreTorrent`), and remote qBittorrent controller (`qBitController`). | [Unchained](https://github.com/LivingWithHippos/unchained-android) · [LibreTorrent](https://github.com/proninyaroslav/libretorrent) · [qBitController](https://github.com/Bartuzen/qBitController) |
+
+### Password Managers & 2FA Authenticators (Complete 2026 Security Vaults)
+
+| App | Category / Sync | Plain-English Explanation | Direct Verified Link |
+|---|---|---|---|
+| <img src="assets/icons/protonpass.png" width="18" height="18" valign="middle" /> &nbsp;**Proton Pass** | Password Manager (FOSS / E2EE Cloud) | Audited Swiss privacy password & passkey manager with built-in **Hide-My-Email aliases** (SimpleLogin) and smooth Android autofill. | [proton.me/pass](https://proton.me/pass) · [protonpass/android-pass](https://github.com/protonpass/android-pass) |
+| <img src="assets/icons/bitwarden.png" width="18" height="18" valign="middle" /> &nbsp;**Bitwarden & Vaultwarden** | Password Manager (FOSS / Cloud or Self-Hosted) | Reddit's #1 universal open-source password & passkey vault (`Vaultwarden` is the `73k+`★ lightweight self-hosted Rust server). | [bitwarden/android](https://github.com/bitwarden/android) · [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) |
+| **KeePassDX & KeePass2Android** | Password Manager (FOSS / Offline `.kdbx`) | Top offline KeePass vaults supporting YubiKey hardware keys, passkeys, and Syncthing/WebDAV/Nextcloud sync. | [KeePassDX](https://github.com/Kunzisoft/KeePassDX) · [KeePass2Android](https://github.com/PhilippC/keepass2android) |
+| <img src="assets/icons/ente.png" width="18" height="18" valign="middle" /> &nbsp;**Ente Auth** | 2FA Authenticator (FOSS / E2EE Cloud + Offline) | **2026 Cross-Platform Gold Standard.** Audited end-to-end encrypted 2FA app syncing seamlessly across Android, iOS, Windows, macOS, Linux, and Web. | [ente.io/auth](https://ente.io/auth/) · [ente/ente](https://github.com/ente/ente) |
+| **Proton Authenticator** | 2FA Authenticator (FOSS / Offline or E2EE Sync) | Standalone open-source 2FA app launched by Proton (July 2025) — free, zero telemetry, automatic backups, **no Proton account required**. | [proton.me/authenticator](https://proton.me/authenticator) · [android-authenticator](https://github.com/protonpass/android-authenticator) |
+| <img src="assets/icons/aegis.png" width="18" height="18" valign="middle" /> &nbsp;**Aegis Authenticator** | 2FA Authenticator (FOSS / Offline Local) | Audited Android-native gold standard for offline-only 2FA with automatic encrypted local backups and custom icon packs. | [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) |
+| <img src="assets/icons/stratum.png" width="18" height="18" valign="middle" /> &nbsp;**Stratum** *(ex-Authenticator Pro)* | 2FA Authenticator (FOSS / Offline + Wear OS) | Polished Material 3 open-source 2FA app (`4.6k+`★) featuring custom icons, categories, encrypted backups, and Wear OS support. | [stratumauth/app](https://github.com/stratumauth/app) |
+| **2FAS Auth** | 2FA Authenticator (FOSS / Cloud Sync) | Clean audited open-source 2FA app with desktop browser autofill extension and cross-platform Android/iOS backup compatibility. | [2fas.com](https://2fas.com/) · [twofas/2fas-android](https://github.com/twofas/2fas-android) |
+| **SimpleLogin & Addy.io** | Email Aliasing (FOSS) | Generate unique forwarding aliases for every website so spam and data breaches can be killed with one toggle. | [simple-login/app](https://github.com/simple-login/app) · [addy-android](https://github.com/anonaddy/addy-android) |
+
+### Self-Hosted Cloud, Terminal, Sync, Core Utilities & Fossify Suite
+
+| App | Category / Scope | Plain-English Explanation | Direct Verified Link |
+|---|---|---|---|
 | <img src="assets/icons/termux.png" width="18" height="18" valign="middle" /> &nbsp;**Termux** | Linux Terminal (Stock) | Full native Linux shell (`pkg`/`apt`), Python/Node/Git/SSH, `proot-distro` Linux containers, and `Termux:X11` desktops without root. | [termux/termux-app](https://github.com/termux/termux-app) |
-| **Material Files** | File Manager (Stock / Root) | Crisp open-source Material file manager supporting SFTP, SMB, WebDAV, FTP server mode, archive browsing, and root. | [zhanghai/MaterialFiles](https://github.com/zhanghai/MaterialFiles) |
-| **MiXplorer** | File Manager (Stock / Root) | Legendary XDA dual-pane power file manager supporting cloud drives, SQLite/APK editing, archive inspection, and root. | [XDA MiXplorer](https://xdaforums.com/t/app-2-2-mixplorer-v6-x-released-fully-featured-file-manager.1523691/) |
-| <img src="assets/icons/bitwarden.png" width="18" height="18" valign="middle" /> &nbsp;**Bitwarden** | Password Manager (Stock) | Audited open-source cross-platform password & passkey manager with seamless Android autofill and optional `Vaultwarden` self-hosting. | [bitwarden/android](https://github.com/bitwarden/android) |
-| **KeePassDX** | Password Manager (Stock) | Best-in-class offline open-source `.kdbx` KeePass vault supporting YubiKey hardware keys, passkeys, and biometrics. | [Kunzisoft/KeePassDX](https://github.com/Kunzisoft/KeePassDX) |
-| **Ente Auth** | 2FA Authenticator (Stock) | Open-source end-to-end encrypted TOTP authenticator with cross-device cloud sync, offline mode, and open exports. | [ente/ente](https://github.com/ente/ente) |
-| **Aegis Authenticator** | 2FA Authenticator (Stock) | Audited offline-first FOSS 2FA vault supporting automatic encrypted local backups and custom icon packs. | [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) |
-| <img src="assets/icons/localsend.png" width="18" height="18" valign="middle" /> &nbsp;**LocalSend** | LAN File Sharing (Stock / TV) | Open-source cross-platform AirDrop replacement transferring files/text across Android, Windows, macOS, Linux, iOS, and TV with zero cloud. | [localsend/localsend](https://github.com/localsend/localsend) |
-| <img src="assets/icons/syncthing.png" width="18" height="18" valign="middle" /> &nbsp;**Syncthing-Fork** | P2P Folder Sync (Stock) | Actively maintained continuous peer-to-peer folder sync for photos, Obsidian vaults, KeePass databases, and emulator saves. | [researchxxl/syncthing-android](https://github.com/researchxxl/syncthing-android) |
-| **KDE Connect** | Desktop Integration (Stock) | Deep phone-to-PC integration: shared clipboard, notification mirroring, SMS replies from PC, media remote, and file transfer. | [KDE/kdeconnect-android](https://github.com/KDE/kdeconnect-android) |
-| **FUTO Keyboard** | Keyboard (Stock) | Zero-internet-permission open-source keyboard featuring offline neural voice typing (Whisper) and glide typing. | [futo-org/android-keyboard](https://github.com/futo-org/android-keyboard) |
-| **HeliBoard** | Keyboard (Stock) | Highly customizable open-source AOSP keyboard fork (`6.9k+` stars) with clipboard history, custom themes, and zero telemetry. | [HeliBorg/HeliBoard](https://github.com/HeliBorg/HeliBoard) |
-| **Lawnchair** | Launcher (Stock) | Clean, open-source Pixel-style launcher supporting icon packs, custom grids, and Material You polish. | [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) |
-| **Kvaesitso** | Launcher (Stock) | Search-first open-source launcher combining local file search, contacts, calendar, and minimalist vertical widgets. | [MM2-0/Kvaesitso](https://github.com/MM2-0/Kvaesitso) |
-| **Niagara Launcher** | Launcher (Stock, freemium) | Ergonomic one-handed minimalist alphabetical launcher engineered for clean focus on large modern phones. | [niagaralauncher.app](https://niagaralauncher.app/) |
-| **Breezy Weather** | Weather (Stock) | Gorgeous Material You open-source weather app supporting Open-Meteo, MET Norway, air quality, and animated widgets. | [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) |
-| **Signal & Molly** | Encrypted Messaging (Stock) | Audited E2EE messaging (`Molly` is a hardened Signal fork adding passphrase database encryption and Tor routing). | [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) · [mollyim/mollyim-android](https://github.com/mollyim/mollyim-android) |
-| **Element X** | Matrix Chat (Stock) | Ultra-fast next-gen open-source federated Matrix messenger built in Rust/Kotlin. | [element-hq/element-x-android](https://github.com/element-hq/element-x-android) |
-| **Thunderbird for Android** | Email Client (Stock) | Official open-source successor to K-9 Mail supporting multi-account IMAP/POP3/JMAP and OpenPGP encryption. | [thunderbird/thunderbird-android](https://github.com/thunderbird/thunderbird-android) |
-| **FairEmail** | Privacy Email (Stock) | Ultra-hardened open-source email client by `M66B` stripping remote tracking pixels, phishing links, and HTML bloat. | [M66B/FairEmail](https://github.com/M66B/FairEmail) |
-| **CoMaps & Organic Maps** | Offline Maps (Stock) | Fast, zero-tracking offline OpenStreetMap turn-by-turn navigation (`CoMaps` is the community-governed fork of `Organic Maps`). | [CoMaps/comaps](https://github.com/CoMaps/comaps) · [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) |
-| **Markor & Joplin** | Notes & Markdown (Stock) | Offline local-file Markdown editor (`Markor`) and full E2EE multi-device notebook app (`Joplin`). | [gsantner/markor](https://github.com/gsantner/markor) · [laurent22/joplin](https://github.com/laurent22/joplin) |
-| **Fossify Gallery** | Photo Gallery (Stock) | Ad-free, offline open-source gallery with built-in photo editor, hidden folders, and zero internet permission. | [FossifyOrg/Gallery](https://github.com/FossifyOrg/Gallery) |
-| **Fossify Contacts, Phone & Messages** | Core Comms (Stock) | Clean Material You open-source replacements for stock Google Contacts, Dialer, and SMS (`QUIK` is another great FOSS SMS option). | [FossifyOrg](https://github.com/FossifyOrg/General-Discussion) · [quik-sms/quik](https://github.com/quik-sms/quik) |
-| **Fossify Calendar, Notes, Clock & Music** | Core Utilities (Stock) | Complete zero-tracking offline FOSS suite replacing bloated OEM system utilities. | [Calendar](https://github.com/FossifyOrg/Calendar) · [Notes](https://github.com/FossifyOrg/Notes) · [Clock](https://github.com/FossifyOrg/Clock) · [Music-Player](https://github.com/FossifyOrg/Music-Player) |
+| <img src="assets/icons/immich.png" width="18" height="18" valign="middle" /> &nbsp;**Immich** | Self-Hosted Photos (`123k+`★) | The undisputed open-source self-hosted Google Photos replacement with local AI face/object search and instant background sync. | [immich.app](https://immich.app/) · [immich-app/immich](https://github.com/immich-app/immich) |
+| **Nextcloud & Home Assistant** | Self-Hosted Cloud & Smart Home | Official FOSS Android apps for your personal Nextcloud server and local-first Home Assistant smart home hub. | [nextcloud/android](https://github.com/nextcloud/android) · [home-assistant/android](https://github.com/home-assistant/android) |
+| **Material Files & MiXplorer** | File Managers (Stock / Root) | Best open-source Material file manager (`Material Files`) and legendary XDA dual-pane power file manager (`MiXplorer`) with SMB/SFTP/root. | [MaterialFiles](https://github.com/zhanghai/MaterialFiles) · [XDA MiXplorer](https://xdaforums.com/t/app-2-2-mixplorer-v6-x-released-fully-featured-file-manager.1523691/) |
+| <img src="assets/icons/localsend.png" width="18" height="18" valign="middle" /> &nbsp;**LocalSend & PairDrop** | LAN File Sharing (Stock / TV) | Open-source cross-platform AirDrop replacements (`LocalSend` native app; `PairDrop` instant browser transfer) with zero cloud. | [localsend/localsend](https://github.com/localsend/localsend) · [PairDrop](https://github.com/schlagmichdoch/PairDrop) |
+| <img src="assets/icons/syncthing.png" width="18" height="18" valign="middle" /> &nbsp;**Syncthing-Fork & Round Sync** | P2P & Cloud Sync (FOSS) | Continuous P2P folder sync (`Syncthing-Fork`) and full `rclone` GUI supporting 40+ cloud & NAS backends (`Round Sync`). | [syncthing-android](https://github.com/researchxxl/syncthing-android) · [Round-Sync](https://github.com/newhinton/Round-Sync) |
+| **KDE Connect** | Desktop Integration (FOSS) | Deep phone-to-PC integration: shared clipboard, notification mirroring, SMS replies from PC, media remote, and file transfer. | [KDE/kdeconnect-android](https://github.com/KDE/kdeconnect-android) |
+| **FUTO Keyboard / HeliBoard / FlorisBoard / Unexpected** | Keyboards (FOSS) | Zero-telemetry keyboards (`FUTO` offline Whisper voice, `HeliBoard` AOSP customizable, `FlorisBoard`, `Unexpected` programmer keys for Termux). | [FUTO](https://github.com/futo-org/android-keyboard) · [HeliBoard](https://github.com/HeliBorg/HeliBoard) · [FlorisBoard](https://github.com/florisboard/florisboard) · [Unexpected](https://github.com/Julow/Unexpected-Keyboard) |
+| **Lawnchair / Kvaesitso / KISS / Olauncher / Niagara** | Launchers | Pixel-style (`Lawnchair`), search-first (`Kvaesitso`), ultra-light (`KISS`), minimalist text (`Olauncher`), and ergonomic (`Niagara`). | [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) · [Kvaesitso](https://github.com/MM2-0/Kvaesitso) · [KISS](https://github.com/Neamar/KISS) · [Olauncher](https://github.com/tanujnotes/Olauncher) · [Niagara](https://niagaralauncher.app/) |
+| **Breezy Weather / Signal / Molly / Element X** | Weather & Encrypted Chat | Material You weather (`Breezy Weather`) plus audited E2EE messengers (`Signal`, hardened `Molly`, and Rust Matrix `Element X`). | [Breezy](https://github.com/breezy-weather/breezy-weather) · [Signal](https://github.com/signalapp/Signal-Android) · [Molly](https://github.com/mollyim/mollyim-android) · [Element X](https://github.com/element-hq/element-x-android) |
+| **Thunderbird / FairEmail / Proton Mail** | Privacy Email (FOSS) | Top open-source email clients (`Thunderbird` succeeded K-9 Mail; `FairEmail` strips tracking pixels; `Proton Mail` E2EE). | [Thunderbird](https://github.com/thunderbird/thunderbird-android) · [FairEmail](https://github.com/M66B/FairEmail) · [ProtonMail](https://github.com/ProtonMail/android-mail) |
+| **CoMaps / Organic Maps / OsmAnd** | Offline Maps (FOSS) | Fast zero-tracking offline OpenStreetMap turn-by-turn navigation (`CoMaps` community fork of `Organic Maps`; `OsmAnd` for hiking/GPX). | [CoMaps](https://github.com/CoMaps/comaps) · [Organic Maps](https://github.com/organicmaps/organicmaps) · [OsmAnd](https://github.com/osmandapp/OsmAnd) |
+| **Notesnook / Anytype / Standard Notes / Joplin / Markor** | Notes & PKM (FOSS) | Zero-knowledge E2EE notebooks (`Notesnook`, `Standard Notes`, `Joplin`), local-first Notion alternative (`Anytype`), and plain `.md` (`Markor`). | [Notesnook](https://github.com/streetwriters/notesnook) · [Anytype](https://github.com/anyproto/anytype-kotlin) · [Joplin](https://github.com/laurent22/joplin) · [Markor](https://github.com/gsantner/markor) |
+| **Fossify Suite (+ QUIK SMS)** | Core System Apps (FOSS) | Ad-free, zero-internet Material You open-source replacements for Gallery, Files, Contacts, Phone, Messages, Calendar, Notes, Clock, and Music. | [FossifyOrg](https://github.com/FossifyOrg/General-Discussion) · [Gallery](https://github.com/FossifyOrg/Gallery) · [QUIK SMS](https://github.com/quik-sms/quik) |
 
 ---
 
-## 12 · System-Wide Ad-Blocking, Private DNS, Privacy & Networking
+## 12 · Reddit's Best Underrated & Hidden-Gem Android Apps
 
-> **Full Deep Dive:** [Chapter 11 — Native Private DNS Setup, HaGeZi/OISD Blocklists, RethinkDNS, VPNs & Hardened Browsers](docs/11-ADBLOCKING-DNS-PRIVACY-AND-NETWORKING.md)
+> **Full Deep Dive:** [Chapter 10 — Full Hidden-Gem & Power-User Directory](docs/10-FOSS-MEDIA-MANGA-BOOKS-AND-POWER-APPS.md#reddits-best-underrated--hidden-gem-android-apps)
+
+These are the genuinely indispensable power-user apps repeatedly crowned across `r/androidapps`, `r/fossdroid`, and `r/degoogle` that most generic lists miss:
+
+| Hidden Gem | Requirement / Scope | Plain-English Explanation | Direct Verified Link |
+|---|---|---|---|
+| <img src="assets/icons/imagetoolbox.png" width="18" height="18" valign="middle" /> &nbsp;**Image Toolbox** | Stock Android (FOSS, `16k+`★) | **All-in-One Image Swiss-Army Knife:** offline batch resize/compress, AVIF/WEBP/JXL/PDF conversion, EXIF wiping, OCR, background removal, and 100+ filters. | [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) |
+| **URLCheck** | Stock Android (FOSS) | Intercepts every tapped link to automatically strip UTM tracking parameters, unshorten redirects, run VirusTotal checks, and choose which browser opens it. | [TrianguloY/URLCheck](https://github.com/TrianguloY/URLCheck) |
+| **LinkSheet** | Stock Android (FOSS) | Replaces Android 12–17's broken link-opening picker with a smart bottom sheet supporting link sanitization, per-domain routing, and incognito opens. | [LinkSheet/LinkSheet](https://github.com/LinkSheet/LinkSheet) |
+| **OSS Document Scanner** | Stock Android (FOSS) | Crisp offline zero-ad PDF document scanner with automatic edge detection, perspective crop, and local OCR — kills CamScanner bloat forever. | [OSS-DocumentScanner](https://github.com/ossappscollective/OSS-DocumentScanner) |
+| **Permission Pilot** | Stock Android (FOSS) | Cleanly audits every installed app's permissions, hidden special access, and permission changes over time (by `d4rken`, creator of SD Maid SE). | [d4rken-org/permission-pilot](https://github.com/d4rken-org/permission-pilot) |
+| **Inure App Manager** | Stock / Shizuku / Root (FOSS) | Deep power-user package explorer featuring tracker analytics, usage graphs, split APK extraction, batch operations, and manifest inspection. | [Hamza417/Inure](https://github.com/Hamza417/Inure) |
+| **Amarok Hider** | Stock / Shizuku / Root (FOSS) | One-tap privacy panic switch that instantly hides and obfuscates sensitive apps and private file folders cleanly. | [Deltazefiro/Amarok-Hider](https://github.com/Deltazefiro/Amarok-Hider) |
+| **Key Mapper** | Stock Android (FOSS) | Remaps physical hardware keys (volume buttons, fingerprint gestures, Bluetooth remotes, gamepads) to custom shortcuts, flashlight, or media actions. | [keymapperorg/KeyMapper](https://github.com/keymapperorg/KeyMapper) |
+| **Pixel IMS (`pixel-volte-patch`)** | Shizuku (Zero Root!) | Unlocks carrier-restricted VoLTE, VoWiFi, and 5G on Google Pixel phones in unsupported countries without root (`3.1k+`★). | [kyujin-cho/pixel-volte-patch](https://github.com/kyujin-cho/pixel-volte-patch) · [carrier-ims-for-pixel](https://github.com/ryfineZ/carrier-ims-for-pixel) |
+| **Tasker & MacroDroid** | Stock / Shizuku / Root | Legendary Android automation engines (`Tasker` for limitless pro scripting; `MacroDroid` for intuitive trigger/action/constraint macros). | [tasker.joaoapps.com](https://tasker.joaoapps.com/) · [macrodroid.com](https://www.macrodroid.com/) |
+| **BuzzKill** | Stock Android (Offline) | Smart notification manager adding cooldowns (stop noisy group chats buzzing non-stop), auto-dismiss rules, custom vibrations, and full history. | [Google Play / BuzzKill](https://play.google.com/store/apps/details?id=com.samruston.buzzkill) |
+| **Quick Cursor & Samsung Good Lock** | Stock / Samsung One UI | One-handed edge-triggered screen cursor (`Quick Cursor`) and Samsung's deep modular customization suite (`Good Lock` / `Fine Lock` / `One Hand Operation+`). | [finelock.app](https://finelock.app/) |
+| **ReadYou / Capy Reader / Feeder / FeedFlow** | RSS Readers (FOSS) | Gorgeous Material 3 RSS/Atom readers (`ReadYou`, `Capy Reader` with FreshRSS sync, offline `Feeder`, cross-platform `FeedFlow`). | [ReadYou](https://github.com/ReadYouApp/ReadYou) · [Capy Reader](https://github.com/jocmp/capyreader) · [Feeder](https://github.com/spacecowboy/Feeder) · [FeedFlow](https://github.com/prof18/feed-flow) |
+| **Kiwix & AnkiDroid** | Offline Knowledge & Study (FOSS) | Carry the **entire English Wikipedia** offline (`Kiwix`) and master spaced-repetition flashcards (`AnkiDroid`, `12.5k+`★). | [kiwix/kiwix-android](https://github.com/kiwix/kiwix-android) · [Anki-Android](https://github.com/ankidroid/Anki-Android) |
+| **RadioDroid / Muzei / WallYou / Thumb-Key** | Radio, Wallpapers & Gestures (FOSS) | 30,000+ ad-free radio stations (`RadioDroid`), rotating art/Material You wallpapers (`Muzei`, `WallYou`), and 3×3 swipe keyboard (`Thumb-Key`). | [RadioDroid](https://github.com/segler-alex/RadioDroid) · [Muzei](https://github.com/muzei/muzei) · [WallYou](https://github.com/you-apps/WallYou) · [Thumb-Key](https://github.com/dessalines/thumb-key) |
+
+---
+
+## 13 · Best Android Browsers, Ad-Blocking, Private DNS & VPNs
+
+> **Full Deep Dive:** [Chapter 11 — Complete Browser Comparisons, Native Private DNS, HaGeZi/OISD, RethinkDNS & VPNs](docs/11-ADBLOCKING-DNS-PRIVACY-AND-NETWORKING.md)
+
+### Complete Android Browsers Matrix (December 2026 — Reddit & Privacy Tested)
+
+| Browser | Engine & Extensions | Plain-English Verdict (Dec 2026) | Direct Verified Link |
+|---|---|---|---|
+| <img src="assets/icons/titanium.png" width="18" height="18" valign="middle" /> &nbsp;**Titanium Browser** *(ex-Helium)* | Chromium (Vanadium) · **Extensions YES** | **2026 Reddit Rising Star (`3.5k+`★).** Fully open-source GrapheneOS Vanadium-based Chromium browser with modular extension support (`Titanium Extension`) replacing slower Cromite & dead Kiwi. | [jqssun/android-titanium-browser](https://github.com/jqssun/android-titanium-browser) · [Extension](https://github.com/jqssun/android-titanium-extension) |
+| **Cromite** | Chromium · UserScripts | Long-standing open-source Chromium privacy fork (`8.6k+`★, successor to Bromite) with built-in ad-blocker and tiny RAM footprint *(slower cadence late 2026)*. | [uazo/cromite](https://github.com/uazo/cromite) |
+| **Ultimatum** | Chromium · **Desktop WebExtensions YES** | Active open-source Chromium fork (`1.3k+`★) supporting desktop Chrome Web Store extensions (`uBlock Origin`, Violentmonkey) with real popup menus. | [gonzazoid/Ultimatum](https://github.com/gonzazoid/Ultimatum) |
+| **Brave Browser** | Chromium · Built-in Shields | Fastest plug-and-play Chromium browser with top-tier uBO-compatible cosmetic ad-blocking and background YouTube playback *(turn off Rewards/Leo in Settings)*. | [brave.com](https://brave.com/) · [brave/brave-browser](https://github.com/brave/brave-browser) |
+| **Vivaldi** | Chromium · Built-in Blocker | Power-user productivity browser with desktop-style tab stacks, speed dials, built-in notes, and E2EE sync. | [vivaldi.com/android](https://vivaldi.com/android/) |
+| **Vanadium** | Chromium (GrapheneOS) | Memory-hardened, CFI-mitigated Chromium browser & WebView built exclusively for **GrapheneOS**. | [GrapheneOS/Vanadium](https://github.com/GrapheneOS/Vanadium) |
+| <img src="assets/icons/ironfox.png" width="18" height="18" valign="middle" /> &nbsp;**IronFox** | Gecko (Firefox) · **Full `uBlock Origin`** | **2026 Hardened Firefox Gold Standard** (succeeds Mull): strips Mozilla telemetry, hardens defaults, and supports full `uBlock Origin` + AMO extensions. | [ironfox-oss/IronFox](https://github.com/ironfox-oss/IronFox) |
+| **Waterfox Android** | Gecko · **Full `uBlock Origin`** | Popular `r/browsers` 2026 daily driver offering clean, telemetry-free Firefox speed and full extension support. | [BrowserWorks/waterfox-android](https://github.com/BrowserWorks/waterfox-android) |
+| **Iceraven** | Gecko · **Expanded Add-on Catalog** | Community Firefox fork (`6.6k+`★) exposing expanded add-on collections, `about:config`, and power-user tab tweaks. | [fork-maintainers/iceraven-browser](https://github.com/fork-maintainers/iceraven-browser) |
+| **Firefox & Fennec F-Droid** | Gecko · **Full `uBlock Origin`** | Official Mozilla browser preserving Manifest V2 for full `uBlock Origin` (`Fennec` is the 100% FOSS telemetry-stripped F-Droid build). | [mozilla.org/firefox](https://www.mozilla.org/en-US/firefox/browsers/mobile/android/) · [Fennec F-Droid](https://f-droid.org/packages/org.mozilla.fennec_fdroid/) |
+| **Tor Browser** | Gecko · Bundled NoScript | Official anonymity browser routing 100% of traffic through Tor with anti-fingerprinting and `.onion` support. | [torproject.org](https://www.torproject.org/download/#android) |
+| **DuckDuckGo / Soul / Via** | System WebView | Privacy-first WebView browser with App Tracking Protection (`DuckDuckGo`) and ultra-lightweight (`< 5 MB`) power browsers (`Via`, `Soul`). | [duckduckgo/Android](https://github.com/duckduckgo/Android) · [Via on Play](https://play.google.com/store/apps/details?id=mark.via.gp) |
+| **Bromite & Kiwi** *(archived / legacy)* | Legacy Chromium | Historical pioneers that birthed Cromite & Android Chrome extensions — **do not daily-drive** (outdated Chromium security patches); use **Titanium**, **Ultimatum**, or **IronFox**. | [bromite/bromite](https://github.com/bromite/bromite) · [kiwibrowser/src.next](https://github.com/kiwibrowser/src.next) |
 
 ### 15-Second Zero-App Ad-Blocking (Native Private DNS — `Android 9–17`)
 Open **Settings → Network & internet → Private DNS → Private DNS provider hostname** and enter one of these encrypted DNS-over-TLS (DoT) hostnames (zero apps, zero battery drain, VPN slot stays free!):
@@ -450,27 +513,22 @@ Open **Settings → Network & internet → Private DNS → Private DNS provider 
 | **Control D** | `p2.freedns.controld.com` *(or custom)* | Customizable modern DNS with native HaGeZi/OISD filters and granular per-service routing rules. | [controld.com](https://controld.com/) |
 | **HaGeZi & OISD Blocklists** | *(Enable inside NextDNS / Control D / RethinkDNS / AdAway)* | The 2026 gold-standard curated blocklists (`HaGeZi Multi Pro` + `TIF`, and zero-breakage `OISD`). | [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) · [sjhgvr/oisd](https://github.com/sjhgvr/oisd) |
 
-### Firewalls, Ad-Blockers, VPNs, Browsers & Packet Analyzers
+### Firewalls, Ad-Blockers, VPNs & Packet Analyzers
 
 | Tool | Requirement / Scope | Plain-English Explanation | Direct Verified Link |
 |---|---|---|---|
 | <img src="assets/icons/rethinkdns.png" width="18" height="18" valign="middle" /> &nbsp;**RethinkDNS** | Stock Android (Local VPN) | All-in-one FOSS firewall, DNS ad-blocker, **WireGuard VPN chainer**, Tor router, and live per-app network logger. | [celzero/rethink-app](https://github.com/celzero/rethink-app) |
 | <img src="assets/icons/adaway.png" width="18" height="18" valign="middle" /> &nbsp;**AdAway** | Root (Hosts) or Stock (Local VPN) | Classic open-source hosts-based ad-blocker running systemlessly with zero VPN slot usage on rooted devices. | [AdAway/AdAway](https://github.com/AdAway/AdAway) |
-| **NetGuard** | Stock Android (Local VPN) | Battle-tested open-source no-root firewall letting you block Wi-Fi or mobile data individually per app. | [M66B/NetGuard](https://github.com/M66B/NetGuard) |
-| **TrackerControl** | Stock Android (Local VPN) | Exposes and selectively blocks hidden third-party tracking SDKs inside every installed Android app. | [TrackerControl](https://github.com/TrackerControl/tracker-control-android) |
-| <img src="assets/icons/tailscale.png" width="18" height="18" valign="middle" /> &nbsp;**Tailscale** | Stock Android / TV | Zero-config WireGuard mesh VPN securely linking your phone to your home NAS, Jellyfin, Pi-hole, or Apollo gaming PC from anywhere. | [tailscale/tailscale-android](https://github.com/tailscale/tailscale-android) |
+| **NetGuard & TrackerControl** | Stock Android (Local VPN) | Battle-tested per-app no-root firewall (`NetGuard`) and interactive third-party SDK tracker blocker (`TrackerControl`). | [M66B/NetGuard](https://github.com/M66B/NetGuard) · [TrackerControl](https://github.com/TrackerControl/tracker-control-android) |
+| <img src="assets/icons/tailscale.png" width="18" height="18" valign="middle" /> &nbsp;**Tailscale** | Stock Android / TV | Zero-config WireGuard mesh VPN securely linking your phone to your home NAS, Jellyfin, Immich, Pi-hole, or Apollo gaming PC from anywhere. | [tailscale/tailscale-android](https://github.com/tailscale/tailscale-android) |
 | <img src="assets/icons/wireguard.png" width="18" height="18" valign="middle" /> &nbsp;**WireGuard** | Stock / Root | Fast, minimal official WireGuard VPN client with per-app split tunneling and kernel-module acceleration when rooted. | [WireGuard/wireguard-android](https://github.com/WireGuard/wireguard-android) |
-| **Orbot** | Stock Android | Official Guardian Project Tor proxy routing chosen apps or your whole device through Tor with Snowflake bridges. | [guardianproject/orbot-android](https://github.com/guardianproject/orbot-android) |
-| <img src="assets/icons/ironfox.png" width="18" height="18" valign="middle" /> &nbsp;**IronFox** | Stock Android | **2026 Hardened Firefox Gold Standard** (succeeds Mull): strips Mozilla telemetry, hardens defaults, and runs full `uBlock Origin`. | [ironfox-oss/IronFox](https://github.com/ironfox-oss/IronFox) |
-| **Firefox for Android** | Stock Android | Official Mozilla browser — the only mainstream mobile browser supporting full desktop **`uBlock Origin`**, SponsorBlock, and Dark Reader. | [mozilla.org/firefox](https://www.mozilla.org/en-US/firefox/browsers/mobile/android/) |
-| **Cromite** | Stock Android | Hardened open-source Chromium fork (successor to Bromite) with built-in ad-blocking, anti-fingerprinting, and UserScripts. | [uazo/cromite](https://github.com/uazo/cromite) |
-| **Brave Browser** | Stock Android | Fast Chromium browser with strong built-in Brave Shields ad-blocking and background YouTube audio playback. | [brave/brave-browser](https://github.com/brave/brave-browser) |
-| **ProxyPin** | Stock Android / Desktop | Open-source cross-platform HTTP/HTTPS MITM traffic capture & request rewriter with QR-code pairing. | [wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin) |
-| **PCAPdroid** | Stock / Root | Open-source live packet sniffer inspecting every IP, SNI, and DNS query leaving your apps with Wireshark `.pcap` export. | [emanuele-f/PCAPdroid](https://github.com/emanuele-f/PCAPdroid) |
+| **Mullvad VPN / Proton VPN / IVPN** | Stock Android (FOSS Clients) | The three Privacy Guides gold-standard audited VPNs (`Mullvad` anonymous €5/mo, `Proton VPN` best unlimited free tier + port-forwarding, `IVPN` multi-hop). | [Mullvad](https://github.com/mullvad/mullvadvpn-app) · [ProtonVPN](https://github.com/ProtonVPN/android-app) · [IVPN](https://github.com/ivpn/android-app) |
+| **Orbot** | Stock Android (FOSS) | Official Guardian Project Tor proxy routing chosen apps or your whole device through Tor with Snowflake bridges. | [guardianproject/orbot-android](https://github.com/guardianproject/orbot-android) |
+| **ProxyPin & PCAPdroid** | Stock / Root (FOSS) | Open-source HTTP/HTTPS MITM traffic debugger (`ProxyPin`) and live Wireshark `.pcap` packet sniffer (`PCAPdroid`). | [wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin) · [emanuele-f/PCAPdroid](https://github.com/emanuele-f/PCAPdroid) |
 
 ---
 
-## 13 · Android TV, Google TV, Tablets & Samsung DeX
+## 14 · Android TV, Google TV, Tablets & Samsung DeX
 
 > **Full Deep Dive:** [Chapter 12 — 10-Minute Google TV Ad-Free Cleanup, ADB Private DNS on TV & Tablet/DeX Workflows](docs/12-ANDROID-TV-GOOGLE-TV-AND-TABLETS.md)
 
@@ -478,16 +536,16 @@ Open **Settings → Network & internet → Private DNS → Private DNS provider 
 |---|---|---|---|
 | **Projectivy Launcher** | Android TV / Google TV | Replaces Google TV's ad-filled home screen with a blazing-fast, minimalist, ad-free dashboard featuring built-in Accessibility launcher override. | [spocky/miproja1](https://github.com/spocky/miproja1) |
 | <img src="assets/icons/smarttube.png" width="18" height="18" valign="middle" /> &nbsp;**SmartTube** | Android TV / Google TV | Essential open-source ad-free YouTube TV client with SponsorBlock, Return YouTube Dislike, 4K60 HDR/AV1, and Auto Frame Rate switching. | [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) |
+| <img src="assets/icons/orvix.png" width="18" height="18" valign="middle" /> &nbsp;**Orvix (Android TV)** | Android TV / Google TV (FOSS) | Open-source Leanback TV media hub (`ish4ra/Orvix`) featuring multi-provider sources, cloud/debrid + Free P2P playback, `libmpv` engine, and smart/AI Sinhala subtitles. | [ish4ra/Orvix](https://github.com/ish4ra/Orvix) |
+| <img src="assets/icons/nuvio.png" width="18" height="18" valign="middle" /> &nbsp;**Nuvio TV** | Android TV / Google TV (FOSS) | Official Android TV client for **Nuvio** (`3.9k+`★) supporting Stremio plugins & custom scrapers with slick D-pad navigation and progress sync. | [NuvioMedia/NuvioTV](https://github.com/NuvioMedia/NuvioTV) |
 | **TiviMate** | Android TV / Google TV | Cable-box-grade IPTV player for your own legal M3U/Xtream playlists with multi-view, EPG guide, and instant channel zapping. | [tivimate.com](https://tivimate.com/) |
 | <img src="assets/icons/kodi.png" width="18" height="18" valign="middle" /> &nbsp;**Kodi** | Android TV / Tablets | Open-source home theater powerhouse supporting Dolby Vision/Atmos passthrough, NAS libraries, custom skins, and Python add-ons. | [kodi.tv](https://kodi.tv/) · [xbmc/xbmc](https://github.com/xbmc/xbmc) |
+| <img src="assets/icons/stremio.png" width="18" height="18" valign="middle" /> &nbsp;**Stremio** | Android TV / Google TV | Cross-device media center with native D-pad UI syncing your library and add-ons across phone, PC, and TV. | [stremio.com](https://www.stremio.com/) |
+| <img src="assets/icons/cloudstream.png" width="18" height="18" valign="middle" /> &nbsp;**CloudStream (TV Layout)** | Android TV / Google TV | Open-source modular streaming client with TV-friendly layout and customizable ExoPlayer subtitles. | [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) |
 | <img src="assets/icons/jellyfin.png" width="18" height="18" valign="middle" /> &nbsp;**Jellyfin for Android TV** | Android TV / Google TV | Official 100% free self-hosted Jellyfin TV client with direct-play HDR and customizable subtitles. | [jellyfin/jellyfin-androidtv](https://github.com/jellyfin/jellyfin-androidtv) |
-| **Stremio** | Android TV / Google TV | Cross-device media center with native D-pad UI syncing your library and add-ons across phone, PC, and TV. | [stremio.com](https://www.stremio.com/) |
-| **Nova Video Player** | Android TV / Google TV | Open-source TV video player scraping posters, streaming SMB/SFTP/UPnP NAS libraries, and auto-downloading subtitles. | [nova-video-player/aos-AVP](https://github.com/nova-video-player/aos-AVP) |
-| **VLC for Android TV** | Android TV / Google TV | Rock-solid open-source fallback player for local USB drives, obscure codecs, and network streams. | [videolan/vlc-android](https://github.com/videolan/vlc-android) |
-| **Downloader by AFTVnews** | Android TV Sideloading | Standard remote-friendly TV browser & numeric short-code APK downloader for sideloading without a PC. | [aftvnews.com/downloader](https://www.aftvnews.com/downloader/) |
-| <img src="assets/icons/localsend.png" width="18" height="18" valign="middle" /> &nbsp;**LocalSend** | Android TV / Phone / PC | Instantly beam APKs, wallpapers, `.m3u` files, or videos from your phone/PC to your TV over local Wi-Fi. | [localsend/localsend](https://github.com/localsend/localsend) |
-| **tvQuickActions Pro** | Android TV Remotes | Remap locked Netflix/Prime remote buttons to single/double/long-press shortcuts, radial menus, Auto Frame Rate, and mouse toggle. | [tvdevinfo.com/tvquickactions](https://tvdevinfo.com/tvquickactions/) |
-| **Button Mapper** | Android TV Remotes | Simple, reliable remapper for assigning physical remote buttons to launch SmartTube, Projectivy, or Kodi. | [Google Play / Button Mapper](https://play.google.com/store/apps/details?id=flar2.homebutton) |
+| **Nova Video Player & VLC** | Android TV / Google TV | Open-source TV players for local USB drives and SMB/SFTP/UPnP NAS libraries with automatic movie poster & subtitle fetching. | [nova-video-player/aos-AVP](https://github.com/nova-video-player/aos-AVP) · [vlc-android](https://github.com/videolan/vlc-android) |
+| **Downloader by AFTVnews & LocalSend** | Android TV Sideloading | Remote-friendly short-code APK browser (`Downloader`) and instant Wi-Fi file/APK beaming from phone or PC (`LocalSend`). | [aftvnews.com/downloader](https://www.aftvnews.com/downloader/) · [localsend/localsend](https://github.com/localsend/localsend) |
+| **tvQuickActions Pro & Button Mapper** | Android TV Remotes | Remap locked Netflix/Prime remote buttons to single/double/long-press shortcuts, radial menus, Auto Frame Rate, and mouse toggle. | [tvdevinfo.com/tvquickactions](https://tvdevinfo.com/tvquickactions/) |
 | **ADB TV & atvTools** | Phone → Android TV ADB | Debloat TV bloatware, sideload APKs, paste long URLs/passwords, and run ADB shell commands on your TV directly from your phone. | [adbtv.app](https://adbtv.app/) · [atvTools on Play](https://play.google.com/store/apps/details?id=dev.vodik7.atvtools) |
 | **Aerial Views** | Android TV Screensaver | Open-source screensaver bringing Apple TV's stunning 4K HDR aerial drone flyovers with clock/weather overlays to Android TV. | [theothernt/AerialViews](https://github.com/theothernt/AerialViews) |
 
@@ -517,7 +575,7 @@ adb shell settings put global animator_duration_scale 0.5
 
 ---
 
-## 14 · Developer Tooling, Termux Linux & Security Research
+## 15 · Developer Tooling, Termux Linux & Security Research
 
 > **Full Deep Dive:** [Chapter 14 — Termux + X11 Desktop Setup, Static/Dynamic RE, Building AOSP/LineageOS & GKI Kernels](docs/14-DEVELOPER-TERMUX-AND-SECURITY-RESEARCH.md)
 
@@ -544,7 +602,7 @@ proot-distro install debian && proot-distro login debian
 
 ---
 
-## 15 · Bootloop Rescue, Unbricking, Safety & Legacy Android (`2.3–10`)
+## 16 · Bootloop Rescue, Unbricking, Safety & Legacy Android (`2.3–10`)
 
 > **Full Deep Dives:** [Chapter 13 — Bootloop Rescue, Unbricking & Scam Red Flags](docs/13-TROUBLESHOOTING-UNBRICKING-AND-SAFETY.md) · [Chapter 15 — Vintage Android Revival Guide](docs/15-LEGACY-ANDROID-AND-COMMUNITIES.md)
 
@@ -563,40 +621,41 @@ proot-distro install debian && proot-distro login debian
 
 | Repurposed Role | Recommended Stack | Why It Works Great |
 |---|---|---|
-| **Offline Hi-Fi DAP / Podcast Player** | **Fossify Music Player** + **AntennaPod** + microSD | Older flagships (LG V-series, Xperia, older Galaxy) retain **3.5 mm jacks** and microSD expansion. |
+| **Offline Hi-Fi DAP / Podcast Player** | **Auxio / Musicolet / Fossify Music** + **AntennaPod** + microSD | Older flagships (LG V-series, Xperia, older Galaxy) retain **3.5 mm jacks** and microSD expansion. |
 | **Dedicated Retro Handheld** | **Lemuroid** / **RetroArch** / **PPSSPP** + clip-on controller | Even a 2018 Snapdragon 845 handles PS1, N64, Dreamcast, PSP, and GameCube smoothly. |
 | **Smart Home Wall Dashboard** | **Fully Kiosk Browser** + Home Assistant + **ACC** (`60%` charge cap) | Zero-cost permanent control panel without risking battery swelling. |
 | **Distraction-Free E-Book / Manga Reader** | **KOReader** + **Mihon** + **Syncthing-Fork** | Airplane-mode reading with multi-day standby battery life. |
 
 ### Scam & Malware Red Flags (Never Fall For These)
 - **No "one-click root APK" works on Android 8–17:** `KingoRoot`, `KingRoot`, `iRoot`, `360Root`, and `OneClickRoot` are adware/spyware — real modern root requires an unlocked bootloader + `Magisk` / `KernelSU` / `APatch`.
-- **Never download "pre-built ReVanced APKs" from random websites (`revanced.net`, `revanced.io`):** Only use official **[revanced.app](https://revanced.app/)** to patch your own verified APK locally.
+- **Never download "pre-built Morphe / ReVanced APKs" from random websites (`revanced.net`, `revanced.io`):** Only use official **[morphe.software](https://morphe.software/)** or **[revanced.app](https://revanced.app/)** to patch your own verified APK locally.
 - **Never download Magisk from `magiskmanager.com`:** The sole official source is **[topjohnwu/Magisk](https://github.com/topjohnwu/Magisk)**.
 - **Always check unfamiliar APKs** against **[AppVerifier](https://github.com/soupslurpr/AppVerifier)**, **[VirusTotal](https://www.virustotal.com/)**, and **[Exodus Privacy](https://reports.exodus-privacy.eu.org/)** before installing.
 
 ---
 
-## 16 · Communities, Subreddits, Wikis & Trackers
+## 17 · Communities, Subreddits, FMHY & Trackers
 
 > **Full Deep Dive:** [Chapter 15 — Legacy Revival, Subreddits, XDA & Companion Trackers](docs/15-LEGACY-ANDROID-AND-COMMUNITIES.md)
 
 | Community / Tracker | Focus | Direct Verified Link |
 |---|---|---|
+| **FMHY — Mobile (`freemediaheckyeah`)** | The internet's #1 vetted index of free Android streaming clients, audio tools, FOSS utilities & safety notes | [fmhy.net/mobile](https://fmhy.net/mobile) · [FMHY/FMHY](https://github.com/FMHY/FMHY) |
 | **XDA Forums** | Device-specific Custom ROMs, kernels, bootloader guides, and unbrick threads | [xdaforums.com](https://xdaforums.com/) |
-| **r/Android** | Mainstream Android OS news, AOSP releases, and Google platform policy updates | [reddit.com/r/Android](https://www.reddit.com/r/Android/) |
-| **r/androidapps** | Power-user app discovery, launchers, utilities, and workflows | [reddit.com/r/androidapps](https://www.reddit.com/r/androidapps/) |
-| **r/fossdroid** | 100% Free & Open-Source Android apps, F-Droid, IzzyOnDroid, and Obtainium | [reddit.com/r/fossdroid](https://www.reddit.com/r/fossdroid/) |
+| **r/MorpheApp** | Official **Morphe Manager & Patches** hub (`MicroG-RE`, YouTube/Reddit patches, migrated patch sources) | [reddit.com/r/MorpheApp](https://www.reddit.com/r/MorpheApp/) |
+| **r/Nuvio & r/StremioAddons** | Nuvio Mobile/TV plugins, Stremio add-ons, debrid setups & streaming client optimization | [r/Nuvio](https://www.reddit.com/r/Nuvio/) · [r/StremioAddons](https://www.reddit.com/r/StremioAddons/) |
+| **r/SpotiFLAC & r/musichoarder** | Lossless FLAC archiving, Soulseek/Seeker workflows, and post-Oct 2026 SpotiFLAC alternatives | [r/SpotiFLAC](https://www.reddit.com/r/SpotiFLAC/) · [r/musichoarder](https://www.reddit.com/r/musichoarder/) |
+| **r/animeapp & r/mangapiracy** | Mihon, Komikku, Anikku, AnymeX, Shiru, LNReader, and open-source extension updates | [r/animeapp](https://www.reddit.com/r/animeapp/) · [r/mangapiracy](https://www.reddit.com/r/mangapiracy/) |
+| **r/FREEMEDIAHECKYEAH & r/Piracy** | Massive community-maintained free-media megathreads, safety warnings, and open-web guides | [r/FREEMEDIAHECKYEAH](https://www.reddit.com/r/FREEMEDIAHECKYEAH/) · [r/Piracy](https://www.reddit.com/r/Piracy/) |
+| **r/browsers & r/PasswordManagers** | Deep live comparisons of Titanium, IronFox, Cromite, Waterfox, Proton Pass, Bitwarden & 2FA apps | [r/browsers](https://www.reddit.com/r/browsers/) · [r/PasswordManagers](https://www.reddit.com/r/PasswordManagers/) |
+| **r/Android & r/androidapps** | Android OS news, Google policy updates, and underrated hidden-gem app discovery | [r/Android](https://www.reddit.com/r/Android/) · [r/androidapps](https://www.reddit.com/r/androidapps/) |
+| **r/fossdroid & r/degoogle** | 100% Free & Open-Source Android apps, F-Droid/Obtainium, and practical DeGoogling | [r/fossdroid](https://www.reddit.com/r/fossdroid/) · [r/degoogle](https://www.reddit.com/r/degoogle/) |
 | **r/Magisk** | Magisk, KernelSU, APatch, Zygisk, LSPosed, root hiding & Play Integrity | [reddit.com/r/Magisk](https://www.reddit.com/r/Magisk/) |
-| **r/LineageOS** | Official LineageOS builds, GApps/MicroG setup, and device support | [reddit.com/r/LineageOS](https://www.reddit.com/r/LineageOS/) |
-| **r/GrapheneOS** | Hardened Pixel security, Sandboxed Google Play, and privacy scopes | [reddit.com/r/GrapheneOS](https://www.reddit.com/r/GrapheneOS/) |
-| **r/revancedapp** | Official ReVanced Manager DIY patching help and patch updates | [reddit.com/r/revancedapp](https://www.reddit.com/r/revancedapp/) |
+| **r/LineageOS & r/GrapheneOS** | Official Custom ROM builds, GApps/MicroG, and Pixel security hardening | [r/LineageOS](https://www.reddit.com/r/LineageOS/) · [r/GrapheneOS](https://www.reddit.com/r/GrapheneOS/) |
 | **r/EmulationOnAndroid** | Dolphin, Azahar, NetherSX2, ARMSX2, Switch, RPCSX, Winlator & Turnip drivers | [reddit.com/r/EmulationOnAndroid](https://www.reddit.com/r/EmulationOnAndroid/) |
-| **r/AndroidTV** | Projectivy Launcher, SmartTube, Kodi, Stremio & Google TV ADB debloating | [reddit.com/r/AndroidTV](https://www.reddit.com/r/AndroidTV/) |
-| **r/degoogle** | Practical DeGoogling, MicroG, Work Profile isolation, and privacy setups | [reddit.com/r/degoogle](https://www.reddit.com/r/degoogle/) |
-| **Awesome Shizuku** | Curated directory tracking 150+ Shizuku-powered non-root Android apps | [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) |
-| **Awesome Android Root** | Community-maintained catalog of root managers, Zygisk modules, and LSPosed modules | [awesome-android-root](https://github.com/awesome-android-root/awesome-android-root) |
-| **Android FOSS (`offa`)** | Long-running catalog of free and open-source Android applications | [offa/android-foss](https://github.com/offa/android-foss) |
+| **r/AndroidTV** | Projectivy Launcher, SmartTube, Orvix, Nuvio TV, Kodi, Stremio & Google TV ADB debloating | [reddit.com/r/AndroidTV](https://www.reddit.com/r/AndroidTV/) |
+| **Awesome Shizuku & Awesome Android Root** | Community-maintained directories tracking 150+ Shizuku apps and root modules | [awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) · [awesome-android-root](https://github.com/awesome-android-root/awesome-android-root) |
 
 ---
 
-<sub>**Disclaimer & License:** Maintained by [`ish4ra`](https://github.com/ish4ra) as an independent educational and open-source Android power-user reference (sister project to [`ish4ra/EverythingApplePro`](https://github.com/ish4ra/EverythingApplePro)). Android is a trademark of Google LLC; this project is not affiliated with Google or any device manufacturer. Unlocking bootloaders, rooting, and flashing firmware alter core device security models and carry risk — always maintain off-device backups first. Licensed under [MIT](LICENSE).</sub>
+<sub>**Disclaimer & License:** Maintained by [`ish4ra`](https://github.com/ish4ra) as an independent educational and open-source Android power-user reference (sister project to [`ish4ra/EverythingApplePro`](https://github.com/ish4ra/EverythingApplePro) & home of [`ish4ra/Orvix`](https://github.com/ish4ra/Orvix)). Android is a trademark of Google LLC; this project is not affiliated with Google or any device manufacturer. Unlocking bootloaders, rooting, and flashing firmware alter core device security models and carry risk — always maintain off-device backups first. Licensed under [MIT](LICENSE).</sub>
