@@ -78,6 +78,7 @@ Installing a custom open-source **Mesa Freedreno Turnip** `.zip` inside your emu
 |---|---|---|
 | **K11MCH1 AdrenoToolsDrivers** | The canonical community release hub for verified **Mesa Turnip** and Qualcomm proprietary AdrenoTools `.zip` driver packages. | [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) |
 | **Weab-chan Freedreno Turnip CI** | Automated bleeding-edge Mesa Turnip CI builds tracking upstream Mesa commits for newly supported Adreno revisions. | [Weab-chan/freedreno_turnip-CI](https://github.com/Weab-chan/freedreno_turnip-CI) |
+| **Driver Driver** (utility) | Tracks Turnip releases and saves ZIPs by creator for manual import in compatible emulators on Android 8+ (no root). | [chosen-man/driver-driver](https://github.com/chosen-man/driver-driver) |
 
 > [!NOTE]
 > **GPU Reality Check:** Custom Mesa Turnip drivers work on **Qualcomm Adreno** GPUs (Snapdragon SoCs). **MediaTek Dimensity (ARM Mali)** and **Google Tensor (Mali/Immortalis)** run RetroArch, PPSSPP, DuckStation, Dolphin, Azahar, and NetherSX2 great on stock Vulkan drivers, but have weaker compatibility in Switch and Windows DXVK emulation.
